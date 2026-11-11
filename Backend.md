@@ -705,13 +705,3 @@ Invoke-RestMethod -Uri 'http://localhost:3000/api/productos/1' -Method Patch `
 UPDATE usuarios SET intentos_login = 0, bloqueado_hasta = NULL
 WHERE email = 'admin@ecompacific.com';
 ```
-
----
-
-## 📄 Licencia
-
-ISC - Proyecto académico EcomPacific
-
----
-
-*Última actualización: 24 de octubre de 2026*
