@@ -1,0 +1,20 @@
+# Daily Scrum — Sprint 1
+
+**Período del sprint:** 12–15 de noviembre de 2026  
+**Objetivo:** permitir que el visitante consulte el catálogo público de EcomPacific.  
+**Primera grabación prevista:** viernes 13 de noviembre, 7:00 p. m. (hora de Colombia).  
+**Duración del Daily:** 15 minutos.
+
+## Registro del 13 de noviembre
+
+**Participantes:** por registrar.  
+**Grabación de Teams:** pendiente de agregar después de la reunión.
+
+| Tema | Qué registrar |
+|---|---|
+| Avance hacia el objetivo | Qué se verificó del catálogo y qué falta para que funcione de forma integrada. |
+| Plan hasta el próximo día de trabajo | Qué harán Mario, Jhon y Cristian para acercarse al objetivo. |
+| Impedimentos | Qué bloquea el avance, quién ayudará a resolverlo y cuál es el siguiente paso. |
+| Cambios en el tablero | Issues que cambian de estado o tareas que el equipo decide ajustar. |
+
+Brayan, como Scrum Master, ayudará a resolver los impedimentos que el equipo identifique y enlazará la grabación y los acuerdos en esta página.
