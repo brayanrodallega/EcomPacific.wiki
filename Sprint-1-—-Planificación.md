@@ -12,9 +12,9 @@ Permitir que los visitantes consulten el catálogo y el detalle de un producto, 
 
 | Historia | Prioridad | Resultado esperado | Estimación |
 |---|---|---|---|
-| [HU-01 — Consultar catálogo de productos](https://github.com/brayanrodallega/EcomPacific/issues/18) | P1 | El visitante puede consultar productos activos, con sus precios y disponibilidad. | Pendiente |
-| [HU-02 — Consultar detalle de producto](https://github.com/brayanrodallega/EcomPacific/issues/20) | P1 | El visitante puede abrir un producto desde el catálogo y consultar su descripción, categoría, precio y disponibilidad. | Pendiente |
-| [HU-03 — Iniciar y cerrar sesión de administrador](https://github.com/brayanrodallega/EcomPacific/issues/21) | P1 | El administrador puede entrar y salir del panel. Una persona sin sesión no puede acceder a él. | Pendiente |
+| [HU-01 — Consultar catálogo de productos](https://github.com/brayanrodallega/EcomPacific/issues/18) | P1 | El visitante puede consultar productos activos, con sus precios y disponibilidad. | 2 |
+| [HU-02 — Consultar detalle de producto](https://github.com/brayanrodallega/EcomPacific/issues/20) | P1 | El visitante puede abrir un producto desde el catálogo y consultar su descripción, categoría, precio y disponibilidad. | 3 |
+| [HU-03 — Iniciar y cerrar sesión de administrador](https://github.com/brayanrodallega/EcomPacific/issues/21) | P1 | El administrador puede entrar y salir del panel. Una persona sin sesión no puede acceder a él. | 5 |
 
 La selección definitiva se registrará en GitHub Projects mediante la iteración **Sprint 1**, después de que los Developers revisen las estimaciones y su disponibilidad.
 
