@@ -1,6 +1,6 @@
 # EcomPacific — Wiki del proyecto
 
-EcomPacific es una plataforma de comercio electrónico para gestionar el catálogo, las existencias y los pedidos de una tienda. Los compradores pueden consultar la oferta, preparar su selección y registrar pedidos; el administrador puede mantener actualizado el catálogo y dar seguimiento a los pedidos recibidos.
+EcomPacific es una plataforma de comercio electrónico para gestionar el catálogo, las existencias y los pedidos de una tienda. Los compradores pueden consultar la oferta, preparar su carrito y registrar un pedido como invitados, con pago al recoger en tienda. El administrador puede actualizar el catálogo y dar seguimiento a los pedidos desde un panel de acceso restringido.
 
 ## Equipo
 
@@ -13,18 +13,25 @@ EcomPacific es una plataforma de comercio electrónico para gestionar el catálo
 
 El Product Owner define las prioridades del producto y revisa los incrementos con el equipo.
 
+## Producto y diseño
+
+- [[Visión y alcance del producto]] — usuarios, necesidades y alcance de la primera versión.
+- [[Requerimientos del producto]] — funcionalidades, reglas de negocio y requisitos de calidad.
+- [[Arquitectura y modelo de datos]] — componentes del sistema y diseño de la base de datos.
+- [Prototipo navegable en Figma](https://www.figma.com/design/2Jb8JYkfrtyNRTqSIAiSTc/Untitled?node-id=6-2) — recorridos simulados de compra y administración, con estados de disponibilidad, pantallas vacías y errores.
+
 ## Planificación y seguimiento
 
-- [[Cronograma de liberación]] — cinco sprints y liberación prevista para el 13 de diciembre de 2026.
+- [[Product Backlog]] — épicas, historias de usuario y criterios de priorización.
+- [[Cronograma de liberación]] — cinco sprints y liberación v1.0 prevista para el 13 de diciembre de 2026.
 - [[Sprint 1 — Planificación]] — objetivo, historias candidatas y plan de trabajo del 12 al 15 de noviembre.
 - [[Definición de Terminado]] — criterios para considerar terminada una historia.
 - [[Daily Scrum — Sprint 1]] — seguimiento del objetivo, acuerdos e impedimentos.
 - [[Sprint Review y Retrospectiva — Sprint 1]] — revisión del incremento y acciones de mejora del equipo.
 
-## Repositorio y diseño
+## Repositorio y tablero
 
-- [Repositorio de EcomPacific](https://github.com/brayanrodallega/EcomPacific)
-- [Historias y tareas](https://github.com/brayanrodallega/EcomPacific/issues)
-- [Tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2)
-- [Diseño de base de datos](https://github.com/brayanrodallega/EcomPacific/tree/sprint-1/database)
-- **Mockup en Figma:** enlace pendiente.
+- [Repositorio y README principal](https://github.com/brayanrodallega/EcomPacific) — tecnologías, estructura de carpetas, configuración y ejecución local.
+- [Historias y tareas en GitHub Issues](https://github.com/brayanrodallega/EcomPacific/issues) — criterios de aceptación, tareas y evidencias.
+- [Tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2) — prioridades, iteraciones y estado del trabajo.
+- [Archivos de diseño de base de datos](https://github.com/brayanrodallega/EcomPacific/tree/sprint-1/database) — diagrama entidad–relación, modelo relacional y script SQL inicial.
