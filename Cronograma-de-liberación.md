@@ -35,3 +35,5 @@ Los viernes, sábados y domingos a las **7:00 p. m. (hora de Colombia)** se mant
 - **13 de diciembre — v1.0:** entrega académica y demostración de las funcionalidades terminadas.
 
 Las versiones son acumulativas. Cada liberación incluye las historias que cumplen sus criterios de aceptación y la Definición de Terminado. Las historias pendientes regresan al Product Backlog para revisar su prioridad y selección.
+
+> El arranque del Sprint 1 estaba previsto del 12 al 15 de noviembre. En ese período se definieron las historias candidatas, pero el equipo no inició su ejecución. El Sprint 1 se reprogramó para el 18–22 de noviembre de 2026.
