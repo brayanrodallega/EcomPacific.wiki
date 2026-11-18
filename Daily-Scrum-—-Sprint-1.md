@@ -18,3 +18,5 @@
 | Cambios en el tablero | Issues que cambian de estado o tareas que el equipo decide ajustar. |
 
 Brayan, como Scrum Master, ayudará a resolver los impedimentos que el equipo identifique y enlazará la grabación y los acuerdos en esta página.
+
+> El arranque del Sprint 1 estaba previsto del 12 al 15 de noviembre. En ese período se definieron las historias candidatas, pero el equipo no inició su ejecución. El Sprint 1 se reprogramó para el 18–22 de noviembre de 2026.
