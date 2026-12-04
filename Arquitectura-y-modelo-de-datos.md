@@ -2,11 +2,11 @@
 
 ## Componentes del sistema
 
-| Componente | Tecnología prevista | Responsabilidad |
+| Componente | Tecnología | Responsabilidad |
 |---|---|---|
-| Frontend | React, TypeScript y Vite | Mostrar el catálogo, el carrito y el panel administrativo. Consume la API. |
-| Backend | NestJS, TypeScript y Sequelize | Exponer la API, validar solicitudes, controlar el acceso administrativo y aplicar las reglas de catálogo, inventario y pedidos. |
-| Base de datos | MySQL | Guardar productos, categorías, cuentas administrativas y pedidos. |
+| Frontend | React, TypeScript y Vite | Catálogo, detalle, acceso y panel para crear y editar productos. Consume la API. El carrito sigue planificado. |
+| Backend | NestJS, TypeScript y Sequelize | API de catálogo y autenticación, validación de solicitudes y operaciones administrativas de productos. Pedidos sigue como alcance previsto. |
+| Base de datos | MySQL | Persistir categorías, productos, inventario y usuarios del incremento actual. |
 
 El navegador se comunica con el backend mediante la API. El backend consulta y actualiza MySQL; el frontend no se conecta directamente a la base de datos.
 
@@ -14,13 +14,18 @@ El navegador se comunica con el backend mediante la API. El backend consulta y a
 
 | Carpeta | Contenido |
 |---|---|
-| `frontend/` | Aplicación web. |
+| `frontend/frontend-app/` | Aplicación React y configuración de Vite. |
 | `backend/` | API y reglas de negocio. |
-| `database/` | Diagrama entidad–relación, modelo relacional y script SQL inicial. |
+| `database/` | Diagramas y SQL de diseño inicial. |
+| `backend/src/migrations/` | Migraciones Sequelize para el esquema que usa la aplicación. |
+
+## Esquema vigente de la aplicación
+
+Las [migraciones de Sequelize](https://github.com/brayanrodallega/EcomPacific/tree/sprint-3/backend/src/migrations) de la rama `sprint-3` son la referencia para levantar el backend local. Crean `categorias`, `producto`, `inventario` y `usuarios`. El campo `producto.activo` controla si el producto se muestra en el catálogo. Las tablas de carrito y pedidos del SQL inicial pertenecen al diseño, no a esas migraciones.
 
 ## Diseño de la base de datos
 
-**Responsable:** Cristian Arias.
+**Responsable:** Cristian Arias. Los siguientes archivos conservan el diseño inicial del Sprint 1. No ejecutes ese SQL en lugar de `npm run db:migrate` para preparar la base de la aplicación actual.
 
 | Entregable | Qué debe mostrar | Enlace |
 |---|---|---|
