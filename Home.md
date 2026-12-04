@@ -23,8 +23,8 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 ## Planificación y seguimiento
 
 - [[Product Backlog]] — épicas, historias de usuario y criterios de priorización.
-- [[Cronograma de liberación]] — cinco sprints y liberación v1.0 prevista para el 13 de diciembre de 2026.
-- [[Sprint 1 — Planificación]] — objetivo, historias candidatas y plan de trabajo del 12 al 15 de noviembre.
+- [[Cronograma de liberación]] — cuatro sprints. Cierre interno previsto para el 13 de diciembre; sustentación el 16 de diciembre como fecha tentativa, pendiente de confirmación.
+- [[Sprint 1 — Planificación]] — objetivo e historias candidatas; cierre efectivo el 29 de noviembre de 2026.
 - [[Definición de Terminado]] — criterios para considerar terminada una historia.
 - [[Daily Scrum — Sprint 1]] — seguimiento del objetivo, acuerdos e impedimentos.
 - [[Sprint Review y Retrospectiva — Sprint 1]] — revisión del incremento y acciones de mejora del equipo.
