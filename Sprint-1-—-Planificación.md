@@ -1,8 +1,9 @@
 # Sprint 1 — Planificación
 
 **Proyecto:** EcomPacific  
-**Período:** 12 al 25 de noviembre de 2026  
-**Estado:** Propuesta pendiente de validación en la Sprint Planning.
+**Período vigente registrado:** 18–29 de noviembre de 2026. El arranque se reprogramó para el 18–22 y el cierre efectivo fue el 29.
+
+**Estado:** sprint cerrado. El alcance que sigue corresponde a la propuesta inicial; esta página no confirma la selección final ni la ejecución de la Sprint Planning. Consulta el [[Cronograma de liberación]] para la secuencia vigente.
 
 ## Objetivo del sprint
 
