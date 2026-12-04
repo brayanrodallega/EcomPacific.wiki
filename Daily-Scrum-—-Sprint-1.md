@@ -5,6 +5,16 @@
 **Estado de la evidencia:** no hay participantes ni grabación registrados en esta página.  
 **Duración del Daily:** 15 minutos.
 
+## Avances fechados del Sprint 1
+
+Seguimiento reconstruido a partir de PR y tareas de GitHub. Las fechas corresponden a los cambios registrados, no a la realización de un Daily.
+
+| Fecha del avance | Trabajo previo verificado | Siguiente paso | Bloqueos o pendientes |
+| --- | --- | --- | --- |
+| **19 nov.** | Se integró la consulta pública del catálogo ([PR #72](https://github.com/brayanrodallega/EcomPacific/pull/72)). | Conectar y verificar la pantalla con la consulta pública. | Sin impedimento específico documentado para este cambio. |
+| **23 nov.** | Se integraron la validación y el ajuste del detalle público ([PR #79](https://github.com/brayanrodallega/EcomPacific/pull/79)). | Conectar el detalle en frontend y comprobar productos disponibles y agotados. | El detalle en frontend no se integró en este sprint. |
+| **25 nov.** | Se integraron la pantalla del catálogo ([PR #78](https://github.com/brayanrodallega/EcomPacific/pull/78)) y los datos iniciales de prueba ([PR #80](https://github.com/brayanrodallega/EcomPacific/pull/80)). | Validar el recorrido del catálogo y trasladar la integración de detalle pendiente. | Datos adicionales de detalle [#73](https://github.com/brayanrodallega/EcomPacific/issues/73) quedaron abiertos. |
+
 ## Plantilla del registro
 
 **Participantes:** por registrar.  
