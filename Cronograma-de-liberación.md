@@ -28,6 +28,20 @@ El avance con el docente se prepara los miércoles. Las fechas de cierre de la t
 - **Cierre operativo del Sprint 2:** registrado el 4 de diciembre. Se mantiene el corte planificado del 3. Sprint Review y retrospectiva: sin acta registrada.
 - **Sprint 3 (4–6 de diciembre):** se trasladan los pendientes #73, #81 y #85. Se continúa la edición de productos (#23) y se planifican visibilidad (#24) y existencias (#25).
 
+## Cierre de los sprints 1 y 2
+
+Resumen elaborado el 4 de diciembre a partir del historial de GitHub y las pruebas registradas. No es un acta de reunión; las mejoras quedan como propuestas para el equipo.
+
+### Sprint 1 · Cierre: 29 de noviembre
+
+- **Resultado:** se avanzó en el catálogo público y quedó integrada la consulta de detalle en el backend ([PR #79](https://github.com/brayanrodallega/EcomPacific/pull/79)). La conexión de la pantalla de detalle a la API se integró después, en el PR #98.
+- **Mejora propuesta:** al iniciar el sprint, dividir cada historia en subtareas y dejarlas con responsable y criterio de aceptación en el tablero.
+
+### Sprint 2 · Corte: 3 de diciembre; cierre registrado: 4 de diciembre
+
+- **Resultado:** los PR #98, #99 y #100 integraron el detalle, el acceso administrativo y la creación de productos el 4 de diciembre, después del corte. Las [[Pruebas integradas del catálogo y la administración]] registran lo comprobado localmente. Los pendientes se trasladaron al Sprint 3 sin cerrar historias por el solo hecho de fusionarlas.
+- **Mejora propuesta:** confirmar la rama destino y quién revisará cada PR antes de abrirlo.
+
 ## Hitos de liberación
 
 - **v0.1:** catálogo y detalle verificables, con evidencia de los criterios de aceptación.
