@@ -24,3 +24,5 @@
 - **Qué dificultó el trabajo:** por registrar.
 - **Mejora concreta para el Sprint 2:** por acordar.
 - **Responsable y forma de comprobar la mejora:** por acordar.
+
+**Páginas relacionadas:** [[Sprint 1 — Planificación]] · [[Daily Scrum — Sprint 1]] · [[Cronograma de liberación]]
