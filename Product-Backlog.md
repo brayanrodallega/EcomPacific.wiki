@@ -2,7 +2,7 @@
 
 El Product Backlog reúne las necesidades del producto. En GitHub Projects se consultan el orden de las historias, sus estimaciones y su estado. Cada historia tiene sus criterios de aceptación en GitHub Issues.
 
-**Tablero del producto:** enlace directo pendiente de agregar.  
+**Tablero del producto:** [GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2).  
 **Historias y tareas:** [GitHub Issues](https://github.com/brayanrodallega/EcomPacific/issues).
 
 ## Épicas del producto
@@ -18,6 +18,8 @@ El Product Backlog reúne las necesidades del producto. En GitHub Projects se co
 
 El Product Owner ordena las historias según el valor que aportan. Los Developers revisan sus dependencias y estiman su tamaño antes de seleccionarlas para un sprint.
 
-Para el Sprint 1, la **HU-01 — Consultar catálogo** es la candidata principal. La **HU-02 — Consultar detalle** se seleccionará si hay capacidad para completarla sin poner en riesgo el objetivo del sprint. La **HU-13 — Buscar y filtrar productos** es una mejora opcional.
+En el Sprint 1 se priorizó el catálogo; el detalle se completó en la integración posterior. Para no confundir el alcance con entregas, consulta **Seguimiento de tareas por sprint** en el [[Cronograma de liberación]].
+
+**Estado de referencia — Sprint 3:** HU-01 a HU-05 cuentan con código integrado; HU-06, HU-07 y HU-08 están planificadas en el Sprint 3. HU-09 a HU-12 no se presentan como implementadas; su selección se decide en planificación. HU-13 continúa como mejora opcional.
 
 En la Sprint Planning se asigna la iteración únicamente a las historias seleccionadas. Completar una tarea de diseño o documentación no cambia por sí solo el estado de la historia a `Done`.
