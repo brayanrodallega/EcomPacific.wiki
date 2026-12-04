@@ -25,6 +25,9 @@ El avance con el docente se prepara los miércoles. Las fechas de cierre de la t
 - **Frontend posterior al corte:** el 4 de diciembre (hora de Colombia) se integraron en `sprint-2` el [detalle de producto, PR #98](https://github.com/brayanrodallega/EcomPacific/pull/98) a las 00:06, el [acceso administrativo, PR #99](https://github.com/brayanrodallega/EcomPacific/pull/99) a las 00:12 y el [formulario de nuevo producto, PR #100](https://github.com/brayanrodallega/EcomPacific/pull/100) a las 00:26.
 - **Validación posterior al corte:** las [[Pruebas integradas del catálogo y la administración]] registran la comprobación local de HU-01 a HU-04 del 4 de diciembre. Los resultados no sustituyen la revisión del equipo ni implican el cierre automático de las historias.
 
+- **Cierre operativo del Sprint 2:** registrado el 4 de diciembre. Se mantiene el corte planificado del 3. Sprint Review y retrospectiva: sin acta registrada.
+- **Sprint 3 (4–6 de diciembre):** se trasladan los pendientes #73, #81 y #85. Se continúa la edición de productos (#23) y se planifican visibilidad (#24) y existencias (#25).
+
 ## Hitos de liberación
 
 - **v0.1:** catálogo y detalle verificables, con evidencia de los criterios de aceptación.
