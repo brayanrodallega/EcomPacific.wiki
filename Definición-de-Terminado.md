@@ -1,6 +1,6 @@
 # Definición de Terminado — EcomPacific
 
-**Estado:** propuesta para acordar con el equipo al iniciar el Sprint 1.
+**Estado:** propuesta documentada desde el Sprint 1. Se conserva como referencia de revisión para los sprints siguientes; no sustituye la aceptación del equipo.
 
 Una historia de usuario se considera terminada cuando:
 
@@ -10,7 +10,7 @@ Una historia de usuario se considera terminada cuando:
 - [ ] La issue enlaza el pull request y registra qué se probó y cuál fue el resultado.
 - [ ] La funcionalidad puede demostrarse desde la versión integrada y no tiene fallos conocidos que impidan el recorrido previsto.
 
-## Cómo se aplica en el Sprint 1
+## Ejemplo de aplicación: catálogo del Sprint 1
 
 Para marcar **HU-01 — Consultar catálogo** como terminada, el equipo deberá abrir el catálogo desde la versión integrada, verificar que muestra los productos activos con su precio y disponibilidad, y comprobar los estados de catálogo vacío y error de consulta.
 
