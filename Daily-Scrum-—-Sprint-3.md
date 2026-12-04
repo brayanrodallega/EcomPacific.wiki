@@ -2,11 +2,13 @@
 
 **Período:** 4 al 6 de diciembre de 2026. **Estado:** en curso. Registrar únicamente los Dailies que se hagan.
 
-## Punto de partida verificable · 4 de diciembre
+## Base para el próximo Daily
 
-- Edición integrada en `sprint-3` con [PR #105](https://github.com/brayanrodallega/EcomPacific/pull/105).
-- Visibilidad, existencias y carrito tienen cuatro subtareas por rol en «Ready». Esto es un estado del tablero, no un reporte de reunión.
-- Revisar el [Tablero de EcoPacific](https://github.com/users/brayanrodallega/projects/5/views/2) antes de registrar bloqueos o próximos pasos.
+Estos son los avances consultados el 4 de diciembre; el Daily del equipo aún está por registrar.
+
+| Trabajo previo verificado | Siguiente paso propuesto | Bloqueos o pendientes |
+| --- | --- | --- |
+| Edición integrada en `sprint-3` con [PR #105](https://github.com/brayanrodallega/EcomPacific/pull/105). Visibilidad, existencias y carrito tienen subtareas en «Ready». | Tomar primero visibilidad y existencias; iniciar carrito según capacidad. | Datos de edición [#89](https://github.com/brayanrodallega/EcomPacific/issues/89) y pendientes trasladados [#73](https://github.com/brayanrodallega/EcomPacific/issues/73), [#81](https://github.com/brayanrodallega/EcomPacific/issues/81), [#85](https://github.com/brayanrodallega/EcomPacific/issues/85). Confirmar en el Daily cuáles son impedimentos reales. |
 
 ## Plantilla del registro
 
