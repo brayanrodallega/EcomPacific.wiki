@@ -1,68 +1,29 @@
 # EcomPacific — Frontend
 
-Dashboard web para consultar el catálogo real que expone el backend de EcomPacific. Esta fase cubre solo la vista pública de productos; no incluye autenticación, carrito, pagos ni administración.
+Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/EcomPacific/tree/sprint-3/frontend/frontend-app). React 19, TypeScript, Vite y React Router. El navegador consume la API REST; no se conecta a MySQL.
 
-## Tecnologías
+## Funciones integradas
 
-- React 18 y TypeScript
-- Vite
-- CSS adaptable, sin librerías adicionales de interfaz
-- Fetch API para consumir el backend
+| Función | Pantalla | API |
+| --- | --- | --- |
+| Catálogo y detalle (HU-01 y HU-02) | `/`, `/productos/:id` | `GET /api/productos`, `GET /api/productos/:id` |
+| Acceso administrativo (HU-03) | `/login`, `/admin` | Inicio/cierre de sesión y consulta de la sesión |
+| Listado, creación y edición (HU-04 y HU-05) | `/admin/productos`, `/admin/productos/nuevo`, `/admin/productos/:id/editar` | Listado y categorías administrativos, `POST /api/productos`, detalle administrativo y `PATCH /api/productos/:id` |
 
-## Requisitos
+El carrito y los pedidos todavía no están integrados. La edición de HU-05 cambia los datos comerciales, no la visibilidad ni las existencias.
 
-- Node.js 18 o superior
-- npm
-- Backend EcomPacific en ejecución para cargar productos reales
+## Ejecutar localmente
 
-## Instalación y ejecución
-
-Desde esta carpeta (`frontend/`):
+Usar Node.js 22.12 o posterior y npm. Levantar primero la API según [[Backend]]. Si Vite y la API usan puertos distintos, configura en el backend `CORS_ORIGIN=http://localhost:5173` o el origen exacto que muestre Vite.
 
 ```bash
-npm install
+cd frontend/frontend-app
+npm ci
+VITE_API_BASE_URL=http://localhost:3000/api npm run dev
 ```
 
-Copia `.env.example` a `.env` si necesitas cambiar el destino del proxy de desarrollo. Por defecto, Vite redirige las peticiones `/api` a `http://localhost:3000`, que es el puerto configurado en el backend.
+- `VITE_API_BASE_URL` incluye `/api`. El Vite de este repositorio no configura un proxy. Si omites la variable, el frontend usa `/api` en su mismo origen, que debe servir o redirigir las peticiones a la API.
+- Para probar datos reales, deja `VITE_ECO_MODE` sin definir. El modo `mock` sirve para la demo del catálogo, no para validar la integración administrativa.
+- `npm run build` genera el frontend; define la URL correcta antes de compilar para otro entorno. No guardes credenciales en variables `VITE_*`.
 
-```bash
-npm run dev
-```
-
-Abre la dirección local que indique Vite, normalmente `http://localhost:5173`. Para crear y previsualizar la compilación:
-
-```bash
-npm run build
-npm run preview
-```
-
-## Variables de entorno
-
-| Variable | Uso |
-|---|---|
-| `VITE_API_PROXY_TARGET` | Host del backend para el proxy local de Vite. Valor de ejemplo: `http://localhost:3000`. |
-| `VITE_API_URL` | URL base de la API para un despliegue sin proxy; debe incluir el prefijo, por ejemplo `https://servidor/api`. |
-
-Las variables `VITE_*` se incorporan al cliente. No guardes secretos ni credenciales en ellas.
-
-## Integración con el backend
-
-El dashboard consulta `GET /api/productos`. En desarrollo, la petición pasa por el proxy de Vite. El servicio espera la envoltura `{ success, data, timestamp, path }` que crea el interceptor global del backend, y toma los productos de `data`.
-
-El DTO público de producto contiene `id`, `nombre`, `imagenUrl`, `precio` y `disponible`. La búsqueda por nombre y el orden por precio se aplican en el navegador sobre los productos cargados. Los endpoints de consulta de productos no usan guard de autenticación actualmente.
-
-## Limitaciones conocidas del backend
-
-- No se encontró un endpoint de categorías ni una relación de categoría incluida en el DTO público; por eso el dashboard no muestra filtros de categoría.
-- El DTO excluye descripción y stock; la interfaz no presenta esos campos.
-- No se añadió una vista de detalle: el endpoint por ID devuelve el mismo DTO público y no aporta más información al catálogo actual.
-- En despliegues donde frontend y backend usan orígenes distintos, el equipo debe configurar `CORS_ORIGIN` en el backend para permitir el dominio del frontend. El proxy de Vite cubre el flujo local de desarrollo.
-- Si el backend no está ejecutándose o la base de datos no contiene productos activos, la interfaz muestra el error o el estado vacío correspondiente. No se usan datos ficticios.
-
-## Funcionalidades incluidas
-
-- Catálogo responsive con datos reales de la API.
-- Búsqueda local por nombre y orden por precio.
-- Estados de carga, error recuperable, catálogo vacío y búsqueda sin coincidencias.
-- Indicador de disponibilidad y marcador visual si falta o falla una imagen.
-- Navegación por teclado, etiquetas accesibles y respeto por la preferencia de movimiento reducido.
+Pruebas y límites: [[Pruebas integradas del catálogo y la administración]] y [PR #105](https://github.com/brayanrodallega/EcomPacific/pull/105).
