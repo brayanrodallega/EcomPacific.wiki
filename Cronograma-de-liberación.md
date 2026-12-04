@@ -21,8 +21,8 @@ El avance con el docente se prepara los miércoles. Las fechas de cierre de la t
 
 ### Sprint 2: evidencia de integración
 
-- **Backend durante el período:** [PR #94](https://github.com/brayanrodallega/EcomPacific/pull/94), creación de productos (HU-04), se integró el 2 de diciembre a la rama de autenticación administrativa; ese merge no demuestra por sí solo que el cambio esté integrado en `sprint-2`.
-- **Frontend posterior al corte:** el 4 de diciembre se integraron en `sprint-2` el [detalle de producto, PR #98](https://github.com/brayanrodallega/EcomPacific/pull/98), el [acceso administrativo, PR #99](https://github.com/brayanrodallega/EcomPacific/pull/99) y el [formulario de nuevo producto, PR #100](https://github.com/brayanrodallega/EcomPacific/pull/100).
+- **Backend durante el período:** [PR #94](https://github.com/brayanrodallega/EcomPacific/pull/94), creación de productos (HU-04), se integró el 1 de diciembre a las 7:41 p. m. (Colombia) a la rama de autenticación administrativa; ese merge no demuestra por sí solo que el cambio esté integrado en `sprint-2`.
+- **Frontend posterior al corte:** el 4 de diciembre (hora de Colombia) se integraron en `sprint-2` el [detalle de producto, PR #98](https://github.com/brayanrodallega/EcomPacific/pull/98) a las 00:06, el [acceso administrativo, PR #99](https://github.com/brayanrodallega/EcomPacific/pull/99) a las 00:12 y el [formulario de nuevo producto, PR #100](https://github.com/brayanrodallega/EcomPacific/pull/100) a las 00:26.
 - **Validación pendiente de documentar:** la fusión del formulario de HU-04 no equivale a validar el flujo completo de creación; requiere comprobar la integración con la API y conservar evidencia de la prueba.
 
 ## Hitos de liberación
