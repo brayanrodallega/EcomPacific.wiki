@@ -2,6 +2,8 @@
 
 API REST para la tienda online EcomPacific. Construida con NestJS, TypeScript, Sequelize y MySQL.
 
+**API integrada en Sprint 3:** catálogo y detalle públicos, autenticación y administración del catálogo hasta creación y edición. Carrito y pedidos no están integrados. Para el arranque local en Node 22.12 o superior, carga explícitamente `backend/.env` con `NODE_OPTIONS=--env-file=.env npm run start:dev` desde `backend/`. Si usas Vite en el puerto 5173, ajusta `CORS_ORIGIN=http://localhost:5173` en ese archivo.
+
 ## 📑 Tabla de Contenido
 
 - [Stack Tecnológico](#stack-tecnológico)
@@ -105,7 +107,7 @@ backend/
 │   ├── modules/
 │   │   ├── productos/             # Catálogo, creación y edición ✅
 │   │   ├── autenticacion/         # Login, JWT, roles ✅
-│   │   ├── categorias/            # Solo entidad (pendiente)
+│   │   ├── categorias/            # Entidad; la consulta administrativa vive en productos
 │   │   └── compartido/            # DatabaseModule (Sequelize)
 │   ├── migrations/                # Migraciones Sequelize
 │   └── config/database.config.js  # Config Sequelize CLI
@@ -266,14 +268,15 @@ npm run start:prod
 | GET | `/api/productos` | Catálogo de productos activos | Público |
 | GET | `/api/productos/:id` | Detalle público de un producto | Público |
 | GET | `/api/productos/admin` | Listado completo, incluidos inactivos | ADMIN |
+| GET | `/api/categorias` | Categorías para los formularios de administración | ADMIN |
 | GET | `/api/productos/:id/detalle` | Detalle completo para el formulario admin | ADMIN |
 | POST | `/api/productos` | Crear producto | ADMIN |
 | PATCH | `/api/productos/:id` | Actualizar producto | ADMIN |
 | POST | `/api/auth/login` | Iniciar sesión | Público |
-| POST | `/api/auth/register` | Registrar usuario | Público |
 | POST | `/api/auth/refresh` | Renovar access token | Público |
 | POST | `/api/auth/logout` | Cerrar sesión | Autenticado |
 | GET | `/api/auth/me` | Perfil del usuario actual | Autenticado |
+| GET | `/api/auth/admin/verificacion` | Comprobar el acceso administrativo | ADMIN |
 
 ---
 
@@ -486,19 +489,7 @@ validaciones de creación.
 - **Rate limiting:** 20 solicitudes por minuto solo en este endpoint. Al excederlo:
   `429 Demasiadas solicitudes. Intente más tarde.`
 
-#### `POST /api/auth/register`
-
-```json
-{
-  "nombre": "Juan",
-  "email": "juan@ejemplo.com",
-  "password": "Password123"
-}
-```
-
-El rol se asigna automáticamente como `CLIENTE`. El body **no acepta** `rol`:
-si se envía, la respuesta es `400` (`El campo rol no está permitido`).
-Los administradores se crean solo con el procedimiento manual descrito arriba.
+**Alta de cuentas:** la rama `sprint-3` no expone registro público. Para una cuenta de administración, sigue el procedimiento de administrador inicial.
 
 #### `POST /api/auth/refresh`
 
@@ -569,9 +560,7 @@ npm run test:cov    # Cobertura
 npm run test:e2e    # End-to-end
 ```
 
-Estado actual: la configuración de Jest existe, pero **no hay specs escritos**.
-Las historias HU-01 a HU-05 se verificaron manualmente con Swagger, Postman e
-`Invoke-RestMethod`.
+La configuración de Jest existe, pero el comando de pruebas actual apunta a una ruta `rootDir` que no se resuelve correctamente. La evidencia de verificación local está en [[Pruebas integradas del catálogo y la administración]] y en el [PR #105](https://github.com/brayanrodallega/EcomPacific/pull/105); no equivale a CI aprobada.
 
 ---
 
@@ -584,7 +573,7 @@ Las historias HU-01 a HU-05 se verificaron manualmente con Swagger, Postman e
   "start": "nest start",
   "start:dev": "nest start --watch",
   "start:debug": "nest start --debug --watch",
-  "start:prod": "node dist/main",
+  "start:prod": "node dist/src/main",
   "build": "nest build",
   "prebuild": "rimraf dist",
   "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",
