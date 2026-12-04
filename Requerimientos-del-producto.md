@@ -1,5 +1,7 @@
 # Requerimientos del producto — EcomPacific
 
+**Implementación al 4 de diciembre de 2026:** el incremento actual cubre catálogo, detalle, acceso administrativo, creación y edición (HU-01 a HU-05). Visibilidad, existencias y carrito (HU-06 a HU-08) están en planificación de Sprint 3; el resto de la tabla describe requisitos, no entregas. La trazabilidad por historia está en el [[Cronograma de liberación]].
+
 ## Requerimientos funcionales
 
 | ID | Requerimiento | Historias relacionadas |
