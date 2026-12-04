@@ -1,6 +1,10 @@
 # EcomPacific — Wiki del proyecto
 
-EcomPacific es una plataforma de comercio electrónico para gestionar el catálogo, las existencias y los pedidos de una tienda. Los compradores pueden consultar la oferta, preparar su carrito y registrar un pedido como invitados, con pago al recoger en tienda. El administrador puede actualizar el catálogo y dar seguimiento a los pedidos desde un panel de acceso restringido.
+EcomPacific es una plataforma de comercio electrónico para una tienda.
+
+**Integrado en `sprint-3`:** catálogo público, detalle, acceso administrativo y creación y edición de productos (HU-01 a HU-05). Integrado no significa que todas las historias estén cerradas.
+
+**Por desarrollar o validar:** el flujo dedicado de visibilidad, ajuste de existencias y carrito (HU-06 a HU-08); la gestión de pedidos sigue siendo alcance previsto. Consulta el [[Cronograma de liberación]] para ver el avance y sus pruebas.
 
 ## Equipo
 
@@ -22,16 +26,20 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 
 ## Planificación y seguimiento
 
-- [[Product Backlog]] — épicas, historias de usuario y criterios de priorización.
-- [[Cronograma de liberación]] — cuatro sprints. Cierre interno previsto para el 13 de diciembre; sustentación el 16 de diciembre como fecha tentativa, pendiente de confirmación.
-- [[Sprint 1 — Planificación]] — objetivo e historias candidatas; cierre efectivo el 29 de noviembre de 2026.
-- [[Definición de Terminado]] — criterios para considerar terminada una historia.
-- [[Daily Scrum — Sprint 1]] — seguimiento del objetivo, acuerdos e impedimentos.
-- [[Sprint Review y Retrospectiva — Sprint 1]] — revisión del incremento y acciones de mejora del equipo.
+- [[Product Backlog]] y [tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2) — alcance, tareas y estado actual.
+- [[Cronograma de liberación]] — fechas, hitos y seguimiento con enlaces a issues y pruebas. Cierre interno previsto: 13 de diciembre. Sustentación: 16 de diciembre, tentativa.
+- [[Definición de Terminado]] — criterios de aceptación, integración, revisión y evidencia.
+
+| Sprint | Planificación | Daily | Review y retrospectiva |
+| --- | --- | --- | --- |
+| 1 · cerrado | [[Sprint 1 — Planificación]] | [[Daily Scrum — Sprint 1]] | [[Sprint Review y Retrospectiva — Sprint 1]] |
+| 2 · cerrado | [[Sprint 2 — Planificación]] | [[Daily Scrum — Sprint 2]] | [[Sprint Review y Retrospectiva — Sprint 2]] |
+| 3 · en curso | [[Sprint 3 — Planificación]] | [[Daily Scrum — Sprint 3]] | [[Sprint Review y Retrospectiva — Sprint 3]] |
+| 4 · plantilla | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
 
 ## Repositorio y tablero
 
 - [Repositorio y README principal](https://github.com/brayanrodallega/EcomPacific) — tecnologías, estructura de carpetas, configuración y ejecución local.
 - [Historias y tareas en GitHub Issues](https://github.com/brayanrodallega/EcomPacific/issues) — criterios de aceptación, tareas y evidencias.
 - [Tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2) — prioridades, iteraciones y estado del trabajo.
-- [Archivos de diseño de base de datos](https://github.com/brayanrodallega/EcomPacific/tree/sprint-1/database) — diagrama entidad–relación, modelo relacional y script SQL inicial.
+- [Archivos de diseño de base de datos](https://github.com/brayanrodallega/EcomPacific/tree/sprint-3/database) — diagramas y SQL de diseño inicial; no son las migraciones del backend.
