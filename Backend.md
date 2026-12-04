@@ -2,7 +2,7 @@
 
 API REST para la tienda online EcomPacific. Construida con NestJS, TypeScript, Sequelize y MySQL.
 
-**API integrada en Sprint 3:** catálogo y detalle públicos, autenticación y administración del catálogo hasta creación y edición. Carrito y pedidos no están integrados. Para el arranque local en Node 22.12 o superior, carga explícitamente `backend/.env` con `NODE_OPTIONS=--env-file=.env npm run start:dev` desde `backend/`. Si usas Vite en el puerto 5173, ajusta `CORS_ORIGIN=http://localhost:5173` en ese archivo.
+**API integrada en Sprint 3:** catálogo y detalle públicos, autenticación y administración del catálogo hasta creación y edición. Carrito y pedidos no están integrados. Para el arranque local en Node 22.12 o superior, carga explícitamente `backend/.env` con `node --env-file=.env ./node_modules/@nestjs/cli/bin/nest.js start --watch` desde `backend/`. Si usas Vite en el puerto 5173, ajusta `CORS_ORIGIN=http://localhost:5173` en ese archivo.
 
 ## 📑 Tabla de Contenido
 
@@ -240,9 +240,7 @@ Luego se inicia sesión normalmente con `POST /api/auth/login`.
 
 ```bash
 # Desarrollo (watch)
-npm run start:dev
-
-# Producción
+node --env-file=.env ./node_modules/@nestjs/cli/bin/nest.js start --watch
 npm run build
 npm run start:prod
 ```
