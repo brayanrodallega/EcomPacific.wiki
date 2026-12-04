@@ -44,3 +44,5 @@ Una historia se marcará como terminada cuando cumpla sus criterios de aceptaci�
 - Disponibilidad del equipo y estimación de las historias.
 - Historias seleccionadas y tareas necesarias para completar cada una.
 - Enlaces a las evidencias disponibles: mockups, contratos de API y diseño de base de datos.
+
+**Páginas relacionadas:** [[Daily Scrum — Sprint 1]] · [[Sprint Review y Retrospectiva — Sprint 1]] · [[Cronograma de liberación]]
