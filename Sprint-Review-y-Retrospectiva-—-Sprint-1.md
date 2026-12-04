@@ -1,13 +1,13 @@
 # Sprint Review y Retrospectiva — Sprint 1
 
 **Proyecto:** EcomPacific  
-**Fecha prevista:** domingo 15 de noviembre de 2026  
-**Estado:** pendiente de realizar  
+**Cierre efectivo del Sprint 1:** domingo 29 de noviembre de 2026  
+**Estado de la evidencia:** no consta aquí la realización de la Sprint Review ni de la retrospectiva  
 **Objetivo del sprint:** permitir que el visitante consulte el catálogo público.
 
 ## Sprint Review — Revisión del producto
 
-**Participantes:** por registrar.  
+**Participantes:** sin registro en esta página.  
 **Versión demostrada y enlace:** por registrar.
 
 | Historia | Qué se espera demostrar | Resultado real y evidencia |
