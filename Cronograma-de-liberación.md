@@ -1,39 +1,34 @@
 # Cronograma de liberación — EcomPacific
 
-**Planificación y sustentación inicial:** 10 de octubre al 11 de noviembre de 2026  
-**Inicio del desarrollo:** 12 de noviembre de 2026  
-**Sustentación final del equipo:** 13 de diciembre de 2026
-
-El Sprint 1 dura cuatro días para alinearse con el cierre semanal del domingo. A partir del Sprint 2, los sprints van de lunes a domingo. Las historias de la tabla son candidatas: el equipo confirma la selección en cada Sprint Planning según su capacidad y lo aprendido en el sprint anterior.
+**Planificación inicial:** 10 de octubre al 11 de noviembre de 2026.  
+**Cierre interno del proyecto previsto:** 13 de diciembre de 2026.  
+**Sustentación ante el docente:** 16 de diciembre de 2026 como fecha tentativa, pendiente de confirmación. No equivale al cierre interno.
 
 ## Plan por sprint
 
-| Sprint | Fechas | Objetivo | Historias candidatas | Demostración al cierre |
-|---|---|---|---|---|
-| **Sprint 1** | 12–15 de noviembre | Permitir que el visitante consulte la oferta de la tienda. | **HU-01**: catálogo público. **HU-02**: detalle, si hay capacidad. | Abrir el catálogo y comprobar que muestra los productos activos, su precio y disponibilidad. Si se termina HU-02, abrir también el detalle de un producto. |
-| **Sprint 2** | 16–22 de noviembre | Permitir que el administrador acceda al panel y mantenga la información básica del catálogo. | **HU-03 a HU-05**: acceso, creación y edición de productos. Refinar HU-02 si quedó pendiente. | Iniciar sesión, crear o editar un producto y comprobar que el cambio se refleja en el catálogo público. |
-| **Sprint 3** | 23–29 de noviembre | Controlar qué productos se ofrecen y permitir que el comprador prepare su selección. | **HU-06 a HU-09**: visibilidad, existencias, agregar productos al carrito y ajustar cantidades. | Desactivar un producto o ajustar su stock y comprobar cómo afecta al catálogo y al carrito. |
-| **Sprint 4** | 30 de noviembre–6 de diciembre | Registrar un pedido desde el carrito y permitir que la tienda lo consulte. | **HU-10 y HU-11**: registro del pedido y consulta administrativa. | Registrar un pedido como invitado y verificar que el administrador lo puede consultar con sus productos, cantidades y total. |
-| **Sprint 5** | 7–13 de diciembre | Completar la atención de pedidos y preparar la entrega final. | **HU-12**: gestión de estados. **HU-13**: búsqueda y filtros, solo si queda capacidad después de validar el flujo principal. | Demostrar el recorrido completo: consultar catálogo, preparar carrito, registrar pedido y gestionarlo desde el panel. |
+| Sprint | Fechas (Colombia) | Objetivo y alcance |
+|---|---|---|
+| **Sprint 1** | 18–29 de noviembre | Catálogo público y avance del detalle. El inicio se reprogramó del 12–15 al 18–22 de noviembre; el cierre efectivo fue el 29 de noviembre. |
+| **Sprint 2** | 30 de noviembre–3 de diciembre (planificado) | Detalle de producto, acceso administrativo y avance en creación de productos. Las integraciones del frontend registradas el 4 de diciembre quedan como evidencia posterior al corte. |
+| **Sprint 3** | 4–6 de diciembre (planificado) | Priorizar la integración y comprobación del catálogo administrativo, visibilidad, existencias y carrito, de acuerdo con la capacidad del equipo. |
+| **Sprint 4** | 7–13 de diciembre (planificado) | Priorizar el flujo de pedidos, la integración y las pruebas del MVP; preparar las evidencias de entrega. Búsqueda y filtros solo si queda capacidad. |
+
+Las historias pendientes no se marcan como terminadas por fecha ni por integrar un PR. Se revisan contra sus criterios de aceptación y la [[Definición de Terminado]].
 
 ## Calendario de actividades y evidencias
 
-| Sprint | Sprint Planning | Daily grabado previsto en Teams | Sprint Review y retrospectiva |
-|---|---|---|---|
-| Sprint 1 | Jueves 12 de noviembre | Viernes 13 de noviembre | Domingo 15 de noviembre |
-| Sprint 2 | Lunes 16 de noviembre | Viernes 20 de noviembre | Domingo 22 de noviembre |
-| Sprint 3 | Lunes 23 de noviembre | Viernes 27 de noviembre | Domingo 29 de noviembre |
-| Sprint 4 | Lunes 30 de noviembre | Viernes 4 de diciembre | Domingo 6 de diciembre |
-| Sprint 5 | Lunes 7 de diciembre | Viernes 11 de diciembre | Domingo 13 de diciembre. Coordinar la Review con la sustentación final y realizar después la retrospectiva. |
+El avance con el docente se prepara los miércoles. Las fechas de cierre de la tabla indican el corte del plan, no confirman que se haya realizado una Sprint Review, una retrospectiva ni un Daily. Las fechas reales, los participantes y las evidencias de esas actividades se registran cuando estén disponibles.
 
-Los viernes, sábados y domingos a las **7:00 p. m. (hora de Colombia)** se mantienen las reuniones de coordinación previstas. El viernes se grabará al menos un Daily por semana; la grabación y los acuerdos se enlazarán en la Wiki cuando estén disponibles.
+### Sprint 2: evidencia de integración
+
+- **Backend durante el período:** [PR #94](https://github.com/brayanrodallega/EcomPacific/pull/94), creación de productos (HU-04), se integró el 2 de diciembre a la rama de autenticación administrativa; ese merge no demuestra por sí solo que el cambio esté integrado en `sprint-2`.
+- **Frontend posterior al corte:** el 4 de diciembre se integraron en `sprint-2` el [detalle de producto, PR #98](https://github.com/brayanrodallega/EcomPacific/pull/98), el [acceso administrativo, PR #99](https://github.com/brayanrodallega/EcomPacific/pull/99) y el [formulario de nuevo producto, PR #100](https://github.com/brayanrodallega/EcomPacific/pull/100).
+- **Validación pendiente de documentar:** la fusión del formulario de HU-04 no equivale a validar el flujo completo de creación; requiere comprobar la integración con la API y conservar evidencia de la prueba.
 
 ## Hitos de liberación
 
-- **15 de noviembre — v0.1:** primera versión del catálogo público, si cumple la Definición de Terminado.
-- **6 de diciembre — v0.2:** primer recorrido integrado desde el catálogo hasta el registro y la consulta administrativa del pedido, sujeto a validación.
-- **13 de diciembre — v1.0:** entrega académica y demostración de las funcionalidades terminadas.
+- **v0.1:** catálogo y detalle verificables, con evidencia de los criterios de aceptación.
+- **6 de diciembre — corte de Sprint 3:** incremento integrado para revisión interna, sujeto a validación.
+- **13 de diciembre — objetivo de entrega interna v1.0:** versión con funcionalidades terminadas y evidencia de pruebas. La sustentación ante el docente se coordina por separado.
 
-Las versiones son acumulativas. Cada liberación incluye las historias que cumplen sus criterios de aceptación y la Definición de Terminado. Las historias pendientes regresan al Product Backlog para revisar su prioridad y selección.
-
-> El arranque del Sprint 1 estaba previsto del 12 al 15 de noviembre. En ese período se definieron las historias candidatas, pero el equipo no inició su ejecución. El Sprint 1 se reprogramó para el 18–22 de noviembre de 2026. El cierre efectivo del Sprint 1 fue el domingo 29 de noviembre de 2026.
+Las versiones son acumulativas. Las historias que no cumplen la Definición de Terminado regresan al Product Backlog para revisar su prioridad y selección.
