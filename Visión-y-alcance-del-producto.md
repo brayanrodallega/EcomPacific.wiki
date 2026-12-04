@@ -13,6 +13,8 @@ EcomPacific permitirá a una tienda publicar su oferta y gestionar sus pedidos d
 
 ## Alcance de la primera versión
 
+Esta sección describe el objetivo del producto, no el estado de entrega. En `sprint-3` ya están integrados catálogo, detalle y administración hasta edición. Carrito y pedidos siguen como alcance previsto. El estado por historia se consulta en el [[Cronograma de liberación]].
+
 - **Catálogo público:** consultar productos activos, sus detalles, precios y disponibilidad.
 - **Administración del catálogo:** iniciar sesión, crear y editar productos, activar o desactivar su publicación y ajustar existencias.
 - **Carrito:** agregar productos, modificar cantidades y revisar el total.
