@@ -1,6 +1,6 @@
 # Sprint Review y Retrospectiva — Sprint 3
 
-**Corte previsto:** 6 de diciembre de 2026. **Estado:** sprint en curso; review y retrospectiva por registrar.
+**Fecha de la retrospectiva:** 6 de diciembre de 2026. **Estado:** retrospectiva realizada; cierre técnico pendiente de verificar base de datos.
 
 ## Sprint Review: evidencia disponible y por completar
 
@@ -12,6 +12,25 @@
 
 ## Retrospectiva
 
-Qué funcionó, qué bloqueó y una mejora con responsable: por acordar con el equipo.
+### Qué hicimos bien
+
+- Validamos en Railway los flujos de visibilidad, existencias y carrito, y dejamos las pruebas registradas en comentarios de GitHub.
+- El backend y el frontend reportaron terminado su alcance del sprint. Las tareas de frontend [#102](https://github.com/brayanrodallega/EcomPacific/issues/102), [#104](https://github.com/brayanrodallega/EcomPacific/issues/104), [#111](https://github.com/brayanrodallega/EcomPacific/issues/111) y [#119](https://github.com/brayanrodallega/EcomPacific/issues/119) quedaron cerradas tras la validación.
+
+### Qué no funcionó
+
+- Parte de la integración de frontend se concentró al cierre. El formulario de edición necesitó una segunda pasada para mantener un solo guardado y ajustarse a Figma.
+- Los pendientes de base de datos no quedaron confirmados al cierre de la reunión.
+
+### Puntos de mejora
+
+- Revisar bloqueos y PR abiertos a mitad del sprint, no solo durante el cierre.
+- Cotejar el flujo con Figma y sus criterios de aceptación antes de abrir un PR. Mantener las evidencias de validación en comentarios de cada tarea.
+
+### Conclusión
+
+Backend y frontend terminaron el alcance reportado del Sprint 3. Cristian quedó en revisar si logra terminar los pendientes de base de datos; su cierre no está confirmado. Se dejó para el día siguiente revisar si hay aportes antes de integrar a `develop` y crear la rama `sprint-4`.
+
+**Evidencia:** [Tablero de Miro de la retrospectiva](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764692630950252). El tablero conserva sus permisos.
 
 **Páginas relacionadas:** [[Sprint 3 — Planificación]] · [[Daily Scrum — Sprint 3]] · [[Cronograma de liberación]]
