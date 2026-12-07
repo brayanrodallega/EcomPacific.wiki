@@ -1,6 +1,6 @@
 # Sprint Review y Retrospectiva — Sprint 3
 
-**Fecha de la retrospectiva:** 6 de diciembre de 2026. **Estado:** retrospectiva realizada; cierre técnico pendiente de verificar base de datos.
+**Fecha de la retrospectiva:** 6 de diciembre de 2026. **Estado:** retrospectiva realizada; cierre técnico del 7 de diciembre.
 
 ## Sprint Review: evidencia disponible y por completar
 
@@ -29,7 +29,7 @@
 
 ### Conclusión
 
-Backend y frontend terminaron el alcance reportado del Sprint 3. Cristian quedó en revisar si logra terminar los pendientes de base de datos; su cierre no está confirmado. Se dejó para el día siguiente revisar si hay aportes antes de integrar a `develop` y crear la rama `sprint-4`.
+Backend y frontend terminaron el alcance reportado y validaron en Railway las tareas #102, #104, #111 y #119. El [PR #130](https://github.com/brayanrodallega/EcomPacific/pull/130) se aprobó e integró a `sprint-3`; la ejecución local y evidencia de #73 siguen pendientes. El [PR #131](https://github.com/brayanrodallega/EcomPacific/pull/131) queda abierto: el login consulta `usuarios`, no `Cliente`; el script también debe evitar sobrescribir cuentas por ID. El [PR #132](https://github.com/brayanrodallega/EcomPacific/pull/132) integró `sprint-3` a `develop`. `sprint-4` parte del mismo commit `94116c4`. Railway publicó frontend y backend desde `develop`. Los pendientes pasaron a [[Sprint 4 — Planificación]]; no consta aceptación del docente.
 
 **Evidencia:** [Tablero de Miro de la retrospectiva](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764692630950252). El tablero conserva sus permisos.
 
