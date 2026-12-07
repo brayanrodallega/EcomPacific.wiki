@@ -4,8 +4,8 @@ El entorno de demostración de EcoPacific se publicó el 4 de diciembre de 2026 
 
 | Componente | URL o conexión | Código desplegado |
 | --- | --- | --- |
-| Frontend React + Vite | [Abrir EcoPacific](https://virtuous-nature-production-e95e0b2c.up.railway.app/) | `sprint-3`, directorio `frontend/frontend-app/`. |
-| Backend NestJS | [Catálogo de la API](https://ecompacific-production.up.railway.app/api/productos) | [`deploy/railway-sprint-3`](https://github.com/brayanrodallega/EcomPacific/tree/deploy/railway-sprint-3), basado en `sprint-3` con el ajuste TLS, directorio `backend/`. |
+| Frontend React + Vite | [Abrir EcoPacific](https://virtuous-nature-production-e95e0b2c.up.railway.app/) | `develop`, directorio `frontend/frontend-app/`. |
+| Backend NestJS | [Catálogo de la API](https://ecompacific-production.up.railway.app/api/productos) | `develop`, directorio `backend/`. |
 | MySQL | Red privada de Railway, sin acceso público | Volumen persistente y esquema creado con migraciones de Sequelize. |
 
 ## Configuración aplicada
@@ -21,3 +21,7 @@ El entorno de demostración de EcoPacific se publicó el 4 de diciembre de 2026 
 - El plan Free puede dormir servicios por inactividad o detenerlos si agota el crédito disponible. Conviene abrir el entorno y comprobar el catálogo antes de la sustentación.
 
 [Volver a Home](https://github.com/brayanrodallega/EcomPacific/wiki)
+
+## Cambio del 7 de diciembre
+
+Frontend y backend quedaron conectados a `develop`; el PR #132 está activo en ambos servicios. Conservan sus dominios. MySQL, credenciales y variables no se modificaron. `sprint-4` es la rama de trabajo, no la fuente de la demo estable.
