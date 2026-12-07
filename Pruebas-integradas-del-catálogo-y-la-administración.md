@@ -44,3 +44,16 @@ Tarea de evidencia: [#88](https://github.com/brayanrodallega/EcomPacific/issues/
 ## Alcance de la evidencia
 
 Los resultados documentan pruebas realizadas en el entorno de desarrollo. No acreditan una validación grupal, un despliegue ni el cierre automático de las historias. Si un escenario no se ejecutó, se indica expresamente.
+
+## Evidencias en Railway al cierre del Sprint 3
+
+El 7 de diciembre se documentaron estas validaciones sobre el despliegue de `develop`. Las capturas y los resultados están en los comentarios de GitHub, separados de la validación local del 4 de diciembre.
+
+| Prueba | Evidencia |
+|---|---|
+| Visibilidad y comportamiento al consultar un producto inactivo | [#107](https://github.com/brayanrodallega/EcomPacific/issues/107#issuecomment-7495959779) |
+| Edición de existencias y disponibilidad en el catálogo | [#109](https://github.com/brayanrodallega/EcomPacific/issues/109#issuecomment-7495975643) |
+| Agregar productos, persistencia del carrito y límite de existencias | [#113](https://github.com/brayanrodallega/EcomPacific/issues/113#issuecomment-7495977297) |
+| Ajustar el carrito y revisar avisos de cambios de precio y stock | [#117](https://github.com/brayanrodallega/EcomPacific/issues/117#issuecomment-7495978758) |
+
+Estas pruebas no cubren registro de pedidos, descuento definitivo de inventario ni concurrencia; corresponden al alcance del Sprint 4.
