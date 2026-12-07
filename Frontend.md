@@ -1,6 +1,6 @@
 # EcomPacific — Frontend
 
-Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/EcomPacific/tree/sprint-3/frontend/frontend-app). React 19, TypeScript, Vite y React Router. El navegador consume la API REST; no se conecta a MySQL.
+Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/EcomPacific/tree/develop/frontend/frontend-app). React 19, TypeScript, Vite y React Router. El navegador consume la API REST; no se conecta a MySQL.
 
 ## Funciones integradas
 
@@ -10,7 +10,10 @@ Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/Eco
 | Acceso administrativo (HU-03) | `/login`, `/admin` | Inicio/cierre de sesión y consulta de la sesión |
 | Listado, creación y edición (HU-04 y HU-05) | `/admin/productos`, `/admin/productos/nuevo`, `/admin/productos/:id/editar` | Listado y categorías administrativos, `POST /api/productos`, detalle administrativo y `PATCH /api/productos/:id` |
 
-El carrito y los pedidos todavía no están integrados. La edición de HU-05 cambia los datos comerciales, no la visibilidad ni las existencias.
+| Visibilidad y existencias (HU-06 y HU-07) | Formulario de edición de producto | `PATCH /api/productos/:id`; envía solo los campos modificados. |
+| Carrito (HU-08 y HU-09) | Catálogo, detalle y `/carrito` | Consulta precios, visibilidad y existencias vigentes en la API. |
+
+El carrito guarda la selección en el navegador, permite ajustar cantidades y quitar productos, y avisa si cambia el precio o el stock. Agregar al carrito no reserva inventario ni registra un pedido. El flujo de pedidos y la búsqueda combinada con filtros son alcance del Sprint 4.
 
 ## Ejecutar localmente
 
