@@ -27,7 +27,7 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 ## Planificación y seguimiento
 
 - [[Product Backlog]] y [tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2) — alcance, tareas y estado actual.
-- [[Cronograma de liberación]] — fechas, hitos y seguimiento con enlaces a issues y pruebas. Cierre interno previsto: 13 de diciembre. Sustentación: 16 de diciembre, tentativa.
+- [[Cronograma de liberación]] — fechas, hitos y seguimiento con enlaces a issues y pruebas. Cierre interno previsto: 13 de diciembre. Entrega informada: 15 de diciembre. Sustentación por confirmar.
 - [[Definición de Terminado]] — criterios de aceptación, integración, revisión y evidencia.
 
 | Sprint | Planificación | Daily | Review y retrospectiva |
