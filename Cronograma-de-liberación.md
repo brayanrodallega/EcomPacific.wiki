@@ -2,7 +2,9 @@
 
 **Planificación inicial:** 10 de octubre al 11 de noviembre de 2026.  
 **Cierre interno del proyecto previsto:** 13 de diciembre de 2026.  
-**Sustentación ante el docente:** 16 de diciembre de 2026 como fecha tentativa, pendiente de confirmación. No equivale al cierre interno.
+**Demo de avance (75 %):** miércoles 9 de diciembre.  
+**Entrega final:** 15 de diciembre de 2026, fecha informada por el equipo.  
+**Sustentación ante el docente:** fecha por confirmar. No equivale al cierre interno ni a la entrega.
 
 ## Plan por sprint
 
@@ -11,7 +13,7 @@
 | **Sprint 1** | 18–29 de noviembre | Catálogo público y avance del detalle. El inicio se reprogramó del 12–15 al 18–22 de noviembre; el cierre efectivo fue el 29 de noviembre. |
 | **Sprint 2** | 30 de noviembre–3 de diciembre (planificado) | Detalle de producto, acceso administrativo y avance en creación de productos. Las integraciones del frontend registradas el 4 de diciembre quedan como evidencia posterior al corte. |
 | **Sprint 3** | 4–6 de diciembre (planificado) | Priorizar la integración y comprobación del catálogo administrativo, visibilidad, existencias y carrito, de acuerdo con la capacidad del equipo. |
-| **Sprint 4** | 7–13 de diciembre (planificado) | Priorizar el flujo de pedidos, la integración y las pruebas del MVP; preparar las evidencias de entrega. Búsqueda y filtros solo si queda capacidad. |
+| **Sprint 4** | 7–13 de diciembre (planificado) | Priorizar el flujo de pedidos, la integración y las pruebas del MVP; preparar las evidencias de entrega. Incluye búsqueda y filtros (HU-13, P2), después del flujo de pedidos (HU-10 a HU-12, P0). |
 
 Las historias pendientes no se marcan como terminadas por fecha ni por integrar un PR. Se revisan contra sus criterios de aceptación y la [[Definición de Terminado]].
 
@@ -50,9 +52,9 @@ Estado consultado el **4 de diciembre de 2026**. Los cierres de las issues refle
 | --- | --- | --- |
 | **1** · 18–29 nov. | Catálogo público, HU-01 [#18](https://github.com/brayanrodallega/EcomPacific/issues/18), ya cerrado: datos de prueba, consulta, pantalla y coordinación de pruebas ([#68](https://github.com/brayanrodallega/EcomPacific/issues/68), [#69](https://github.com/brayanrodallega/EcomPacific/issues/69), [#70](https://github.com/brayanrodallega/EcomPacific/issues/70), [#71](https://github.com/brayanrodallega/EcomPacific/issues/71)). El backend de detalle entró con [PR #79](https://github.com/brayanrodallega/EcomPacific/pull/79). | La conexión del detalle en frontend llegó después, con [PR #98](https://github.com/brayanrodallega/EcomPacific/pull/98). |
 | **2** · 30 nov.–3 dic. (corte) | Detalle y acceso administrativo: subtareas de integración y prueba cerradas ([#74](https://github.com/brayanrodallega/EcomPacific/issues/74), [#75](https://github.com/brayanrodallega/EcomPacific/issues/75), [#76](https://github.com/brayanrodallega/EcomPacific/issues/76), [#82](https://github.com/brayanrodallega/EcomPacific/issues/82), [#83](https://github.com/brayanrodallega/EcomPacific/issues/83), [#84](https://github.com/brayanrodallega/EcomPacific/issues/84)). Creación: API, formulario y prueba integrados ([#86](https://github.com/brayanrodallega/EcomPacific/issues/86), [#87](https://github.com/brayanrodallega/EcomPacific/issues/87), [#88](https://github.com/brayanrodallega/EcomPacific/issues/88)). Los PR [PR #98](https://github.com/brayanrodallega/EcomPacific/pull/98), [PR #99](https://github.com/brayanrodallega/EcomPacific/pull/99), [PR #100](https://github.com/brayanrodallega/EcomPacific/pull/100) entraron el 4 dic., después del corte. | Las historias [#20](https://github.com/brayanrodallega/EcomPacific/issues/20), [#21](https://github.com/brayanrodallega/EcomPacific/issues/21), [#22](https://github.com/brayanrodallega/EcomPacific/issues/22) siguen abiertas. Pasaron al Sprint 3 los datos de detalle, la cuenta de prueba y la verificación del esquema ([#73](https://github.com/brayanrodallega/EcomPacific/issues/73), [#81](https://github.com/brayanrodallega/EcomPacific/issues/81), [#85](https://github.com/brayanrodallega/EcomPacific/issues/85)). |
-| **3** · 4–6 dic. (en curso) | Edición, HU-05 [#23](https://github.com/brayanrodallega/EcomPacific/issues/23): [PR #105](https://github.com/brayanrodallega/EcomPacific/pull/105) se fusionó en `sprint-3` el 4 dic. a las 10:41 a. m. de Colombia. Backend, formulario y coordinación ([#90](https://github.com/brayanrodallega/EcomPacific/issues/90), [#91](https://github.com/brayanrodallega/EcomPacific/issues/91), [#92](https://github.com/brayanrodallega/EcomPacific/issues/92)) figuran cerrados. El PR documenta las pruebas de edición, persistencia, cancelación y visibilidad. | La HU-05 sigue abierta, con datos de prueba [#89](https://github.com/brayanrodallega/EcomPacific/issues/89) pendientes. El comportamiento del historial de pedidos no se verificó. |
+| **3** · 4–6 dic. (registro histórico al 4 de diciembre) | Edición, HU-05 [#23](https://github.com/brayanrodallega/EcomPacific/issues/23): [PR #105](https://github.com/brayanrodallega/EcomPacific/pull/105) se fusionó en `sprint-3` el 4 dic. a las 10:41 a. m. de Colombia. Backend, formulario y coordinación ([#90](https://github.com/brayanrodallega/EcomPacific/issues/90), [#91](https://github.com/brayanrodallega/EcomPacific/issues/91), [#92](https://github.com/brayanrodallega/EcomPacific/issues/92)) figuran cerrados. El PR documenta las pruebas de edición, persistencia, cancelación y visibilidad. | La HU-05 sigue abierta, con datos de prueba [#89](https://github.com/brayanrodallega/EcomPacific/issues/89) pendientes. El comportamiento del historial de pedidos no se verificó. |
 
-### Sprint 3: tareas en Ready
+### Sprint 3: tareas que estaban en Ready al 4 de diciembre
 
 | Historia | Backend | Frontend | Base de datos | Coordinación y evidencia |
 | --- | --- | --- | --- | --- |
@@ -69,3 +71,8 @@ El carrito de HU-08 no reserva stock; editar el carrito y registrar pedidos corr
 - **13 de diciembre — objetivo de entrega interna v1.0:** versión con funcionalidades terminadas y evidencia de pruebas. La sustentación ante el docente se coordina por separado.
 
 Las versiones son acumulativas. Las historias que no cumplen la Definición de Terminado regresan al Product Backlog para revisar su prioridad y selección.
+
+## Actualización al 7 de diciembre
+
+- **Sprint 3:** el incremento se integró en `develop` con el [PR #132](https://github.com/brayanrodallega/EcomPacific/pull/132). Incluye visibilidad, existencias y carrito. La [tarea #73](https://github.com/brayanrodallega/EcomPacific/issues/73) quedó en Done; la cuenta administrativa [#81](https://github.com/brayanrodallega/EcomPacific/issues/81) y el [PR #131](https://github.com/brayanrodallega/EcomPacific/pull/131) siguen abiertos en Sprint 4.
+- **Sprint 4:** consulta la [[Sprint 4 — Planificación]] para los flujos de pedidos, búsqueda y filtros, y el tablero para el estado de las subtareas. El 13 de diciembre es el corte interno para integrar, probar y corregir antes de la entrega.
