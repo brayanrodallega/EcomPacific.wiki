@@ -29,7 +29,7 @@
 
 ### Conclusión
 
-Backend y frontend terminaron el alcance reportado y validaron en Railway las tareas #102, #104, #111 y #119. El [PR #130](https://github.com/brayanrodallega/EcomPacific/pull/130) se aprobó e integró a `sprint-3`; la ejecución local y evidencia de #73 siguen pendientes. El [PR #131](https://github.com/brayanrodallega/EcomPacific/pull/131) queda abierto: el login consulta `usuarios`, no `Cliente`; el script también debe evitar sobrescribir cuentas por ID. El [PR #132](https://github.com/brayanrodallega/EcomPacific/pull/132) integró `sprint-3` a `develop`. `sprint-4` parte del mismo commit `94116c4`. Railway publicó frontend y backend desde `develop`. Los pendientes pasaron a [[Sprint 4 — Planificación]]; no consta aceptación del docente.
+Backend y frontend terminaron el alcance reportado y validaron en Railway las tareas #102, #104, #111 y #119. El [PR #130](https://github.com/brayanrodallega/EcomPacific/pull/130) se aprobó e integró a `sprint-3`. La tarea #73 quedó en Done del Sprint 3. El [PR #131](https://github.com/brayanrodallega/EcomPacific/pull/131) queda abierto: el login consulta `usuarios`, no `Cliente`; el script también debe evitar sobrescribir cuentas por ID. El [PR #132](https://github.com/brayanrodallega/EcomPacific/pull/132) integró `sprint-3` a `develop`. `sprint-4` parte del mismo commit `94116c4`. Railway publicó frontend y backend desde `develop`. Los pendientes pasaron a [[Sprint 4 — Planificación]]; no consta aceptación del docente.
 
 **Evidencia:** [Tablero de Miro de la retrospectiva](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764692630950252). El tablero conserva sus permisos.
 
