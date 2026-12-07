@@ -2,7 +2,7 @@
 
 API REST para la tienda online EcomPacific. Construida con NestJS, TypeScript, Sequelize y MySQL.
 
-**API integrada en Sprint 3:** catálogo y detalle públicos, autenticación y administración del catálogo hasta creación y edición. Carrito y pedidos no están integrados. Para el arranque local en Node 22.12 o superior, carga explícitamente `backend/.env` con `node --env-file=.env ./node_modules/@nestjs/cli/bin/nest.js start --watch` desde `backend/`. Si usas Vite en el puerto 5173, ajusta `CORS_ORIGIN=http://localhost:5173` en ese archivo.
+**API vigente en `develop`:** catálogo y detalle públicos, autenticación y administración del catálogo (creación, edición, visibilidad y existencias). El carrito se guarda en el navegador y consulta la API de productos; no hay persistencia del carrito ni reserva de stock en el backend. El módulo de pedidos aún no está integrado. Para el arranque local en Node 22.12 o superior, carga explícitamente `backend/.env` con `node --env-file=.env ./node_modules/@nestjs/cli/bin/nest.js start --watch` desde `backend/`. Si usas Vite en el puerto 5173, ajusta `CORS_ORIGIN=http://localhost:5173` en ese archivo.
 
 ## 📑 Tabla de Contenido
 
@@ -199,12 +199,13 @@ npx sequelize-cli db:migrate:status                # Ver estado
 | Tabla | Descripción |
 |-------|-------------|
 | `categorias` | Categorías de productos (`nombre` único) |
-| `productos` | Catálogo. FK `categoria_id` → `categorias` (`ON UPDATE CASCADE`, `ON DELETE RESTRICT`) |
+| `producto` | Catálogo; `idCategoria` → `categorias.id` (`ON UPDATE CASCADE`, `ON DELETE SET NULL`). El campo `activo` controla la visibilidad. |
+| `inventario` | Existencias; `idProducto` → `producto.idProducto`. Guarda `cantidadDisponible`, `stockMinimo`, `idAlmacen` y `ubicacionAlmacen`. |
 | `usuarios` | Cuentas y roles. Incluye `intentos_login`, `ultimo_login_fallido`, `bloqueado_hasta`, `refresh_token` |
 
 ### Tablas planificadas (aún no existen)
 
-- `carritos`, `carrito_items`
+- `carritos`, `carrito_items`: diseño inicial; el incremento actual usa almacenamiento del navegador.
 - `ordenes`, `orden_items`
 
 > `synchronize: true` está activo solo en desarrollo. En producción se usan migraciones.
@@ -269,7 +270,9 @@ npm run start:prod
 | GET | `/api/categorias` | Categorías para los formularios de administración | ADMIN |
 | GET | `/api/productos/:id/detalle` | Detalle completo para el formulario admin | ADMIN |
 | POST | `/api/productos` | Crear producto | ADMIN |
-| PATCH | `/api/productos/:id` | Actualizar producto | ADMIN |
+| PATCH | `/api/productos/:id` | Actualizar parcialmente datos de producto, visibilidad o inventario | ADMIN |
+| PATCH | `/api/productos/:id/visibilidad` | Cambiar `activo` | ADMIN |
+| PATCH | `/api/productos/:id/existencias` | Cambiar `cantidadDisponible` | ADMIN |
 | POST | `/api/auth/login` | Iniciar sesión | Público |
 | POST | `/api/auth/refresh` | Renovar access token | Público |
 | POST | `/api/auth/logout` | Cerrar sesión | Autenticado |
@@ -293,6 +296,7 @@ Devuelve solo productos con `activo = true`, ordenados por fecha de creación de
       "nombre": "Teclado Mecánico RGB",
       "imagenUrl": "https://ejemplo.com/teclado.jpg",
       "precio": 240000,
+      "cantidadDisponible": 10,
       "disponible": true
     }
   ],
@@ -306,8 +310,7 @@ Devuelve solo productos con `activo = true`, ordenados por fecha de creación de
 - `200` con el producto.
 - `404` si no existe **o si está inactivo**.
 
-Campos públicos: `id`, `nombre`, `imagenUrl`, `precio`, `disponible`.
-`disponible = activo && stock > 0`.
+El listado público devuelve `id`, `nombre`, `imagenUrl`, `precio`, `cantidadDisponible` y `disponible`. El detalle agrega `descripcion`, `idCategoria` y `categoria`. `disponible = activo && cantidadDisponible > 0`.
 
 ---
 
@@ -322,9 +325,9 @@ Requiere `Authorization: Bearer <token>` de un usuario con rol `ADMIN`.
   "nombre": "Laptop Gaming",
   "descripcion": "Laptop para gaming de alto rendimiento",
   "precio": 2500000,
-  "stock": 10,
+  "cantidadDisponible": 10,
   "imagenUrl": "https://ejemplo.com/laptop.jpg",
-  "categoriaId": 1,
+  "idCategoria": 1,
   "activo": true
 }
 ```
@@ -339,13 +342,11 @@ Requiere `Authorization: Bearer <token>` de un usuario con rol `ADMIN`.
     "nombre": "Laptop Gaming",
     "descripcion": "Laptop para gaming de alto rendimiento",
     "precio": 2500000,
-    "stock": 10,
+    "cantidadDisponible": 10,
     "imagenUrl": "https://ejemplo.com/laptop.jpg",
-    "categoriaId": 1,
-    "activo": true,
-    "disponible": true,
-    "creadoEn": "2026-10-24T16:00:00.000Z",
-    "actualizadoEn": "2026-10-24T16:00:00.000Z"
+    "idCategoria": 1,
+    "categoria": "Tecnología",
+    "disponible": true
   },
   "timestamp": "2026-10-24T16:00:00.000Z",
   "path": "/api/productos"
@@ -361,9 +362,9 @@ Requiere `Authorization: Bearer <token>` de un usuario con rol `ADMIN`.
   "errors": {
     "nombre": ["El nombre es obligatorio"],
     "precio": ["El precio debe ser un número positivo"],
-    "stock": ["El stock no puede ser negativo"],
+    "cantidadDisponible": ["El stock no puede ser negativo"],
     "imagenUrl": ["La URL de la imagen debe tener un formato válido"],
-    "categoriaId": ["La categoría con ID 99 no existe"]
+    "idCategoria": ["La categoría con ID 99 no existe"]
   },
   "timestamp": "2026-10-24T16:00:00.000Z",
   "path": "/api/productos"
@@ -377,7 +378,7 @@ Requiere `Authorization: Bearer <token>` de un usuario con rol `ADMIN`.
 #### `GET /api/productos/admin`
 
 Requiere rol `ADMIN`. Devuelve **todos** los productos, activos e inactivos,
-ordenados por fecha de creación descendente. Cada elemento usa `ProductoDetalleDto`,
+ordenados por fecha de creación descendente. Cada elemento usa `ProductoAdministrativoDto`,
 igual que el detalle individual.
 
 Sirve para que el panel administrativo pueda encontrar y reactivar un producto
@@ -392,8 +393,7 @@ desactivado, ya que el catálogo público (`GET /api/productos`) los oculta.
 
 #### `GET /api/productos/:id/detalle`
 
-Requiere rol `ADMIN`. Devuelve **todos** los campos del producto, incluidos los que
-el catálogo público no expone: `descripcion`, `stock`, `activo` y `categoriaId`.
+Requiere rol `ADMIN`. Devuelve el detalle del producto y datos administrativos como `activo`, `marca`, `stockMinimo`, `idAlmacen` y `ubicacionAlmacen`.
 
 Se usa para precargar el formulario de edición. A diferencia del `GET :id` público,
 **funciona también con productos inactivos**, para poder reactivarlos.
@@ -411,22 +411,21 @@ validaciones de creación.
 ```json
 {
   "precio": 2600000,
-  "stock": 8
+  "cantidadDisponible": 8
 }
 ```
 
-**Respuesta `200`:** misma estructura que la creación, con `actualizadoEn` renovado.
+**Respuesta `200`:** DTO administrativo del producto actualizado.
 
 **Reglas:**
 
 - Solo se modifican los campos enviados.
-- Campos permitidos: `nombre`, `descripcion`, `precio`, `stock`, `imagenUrl`,
-  `categoriaId`, `activo`.
+- Campos permitidos: `nombre`, `descripcion`, `precio`, `imagenUrl`, `marca`, `idCategoria`, `activo`, `cantidadDisponible`, `stockMinimo`, `idAlmacen` y `ubicacionAlmacen`.
 - `id`, `creadoEn` y `actualizadoEn` no se pueden modificar (el `ValidationPipe`
   rechaza campos no declarados).
 - Si el producto no existe: `404 Producto con ID X no encontrado`.
 - Body vacío: `400 No se enviaron campos para actualizar`.
-- Si `categoriaId` no existe: `400` con `errors.categoriaId`.
+- Si `idCategoria` no existe: `400` con `errors.idCategoria`.
 - No hay `DELETE`: para retirar un producto del catálogo se envía `{ "activo": false }`.
 
 **Códigos de respuesta:**
@@ -438,6 +437,12 @@ validaciones de creación.
 | `401` | Sin token o token inválido |
 | `403` | Usuario sin rol `ADMIN` |
 | `404` | Producto inexistente |
+
+### HU-06 y HU-07 — Visibilidad y existencias
+
+- `PATCH /api/productos/:id/visibilidad`: cuerpo `{ "activo": false }` (booleano). No modifica inventario. El producto inactivo no aparece en el listado ni en el detalle públicos.
+- `PATCH /api/productos/:id/existencias`: cuerpo `{ "cantidadDisponible": 8 }` (entero no negativo). No modifica la visibilidad. Devuelve `409` si no hay inventario asociado.
+- Ambas rutas requieren rol `ADMIN` y devuelven el DTO administrativo. El formulario de edición puede enviar ambos campos mediante el `PATCH` general.
 
 ---
 
@@ -487,7 +492,7 @@ validaciones de creación.
 - **Rate limiting:** 20 solicitudes por minuto solo en este endpoint. Al excederlo:
   `429 Demasiadas solicitudes. Intente más tarde.`
 
-**Alta de cuentas:** la rama `sprint-3` no expone registro público. Para una cuenta de administración, sigue el procedimiento de administrador inicial.
+**Alta de cuentas:** la rama `develop` no expone registro público. Para una cuenta de administración, sigue el procedimiento de administrador inicial.
 
 #### `POST /api/auth/refresh`
 
@@ -531,17 +536,17 @@ de la compra:
 Reglas asociadas:
 
 - Los pedidos históricos se muestran leyendo **esas copias**, nunca con un `JOIN`
-  a `productos`.
-- No se permite `ON UPDATE CASCADE` desde `orden_items` hacia `productos`.
+  a `producto`.
+- No se permite `ON UPDATE CASCADE` desde `orden_items` hacia `producto`.
 - Los productos no se eliminan físicamente: se desactivan con `activo = false`.
-- Editar un producto escribe únicamente en `productos`.
+- La edición actual guarda los campos de catálogo en `producto` y los de existencias en `inventario`; no modifica pedidos históricos.
 
 > Estado: el módulo de órdenes aún no existe, por lo que esta regla está definida
 > por diseño pero todavía no es verificable en ejecución.
 
 ### Campos actualizables de un producto
 
-- Permitidos: `nombre`, `descripcion`, `precio`, `stock`, `imagenUrl`, `categoriaId`, `activo`.
+- Permitidos: `nombre`, `descripcion`, `precio`, `imagenUrl`, `marca`, `idCategoria`, `activo`, `cantidadDisponible`, `stockMinimo`, `idAlmacen` y `ubicacionAlmacen`.
 - Prohibidos: `id`, `creadoEn`, `actualizadoEn`.
 - Sin `upsert` ni `findOrCreate`: si el producto no existe, se responde `404`.
 
@@ -601,7 +606,7 @@ La configuración de Jest existe, pero el comando de pruebas actual apunta a una
 | Métodos/Props | camelCase | `actualizarProducto()` |
 | Constantes | UPPER_SNAKE | `MAX_INTENTOS` |
 | Enums | PascalCase | `UserRole` |
-| Tablas BD | snake_case plural | `productos` |
+| Tablas BD | Consultar nombres en las migraciones | `producto`, `inventario` |
 | Columnas BD | snake_case | `creado_en` |
 
 ### DTOs
@@ -683,7 +688,7 @@ $login = Invoke-RestMethod -Uri 'http://localhost:3000/api/auth/login' -Method P
 $h = @{ Authorization = "Bearer $($login.data.accessToken)" }
 
 Invoke-RestMethod -Uri 'http://localhost:3000/api/productos/1' -Method Patch `
-  -ContentType 'application/json' -Headers $h -Body '{"stock":8}'
+  -ContentType 'application/json' -Headers $h -Body '{"cantidadDisponible":8}'
 ```
 
 ### Cuenta bloqueada por intentos fallidos
