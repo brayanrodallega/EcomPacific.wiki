@@ -2,9 +2,9 @@
 
 EcomPacific es una plataforma de comercio electrónico para una tienda.
 
-**Integrado en `sprint-3`:** catálogo público, detalle, acceso administrativo y creación y edición de productos (HU-01 a HU-05). Integrado no significa que todas las historias estén cerradas.
+**Integrado en `develop`:** catálogo, acceso administrativo, creación y edición, visibilidad, existencias y carrito. Las historias con evidencias pendientes conservan su estado abierto.
 
-**Por desarrollar o validar:** el flujo dedicado de visibilidad, ajuste de existencias y carrito (HU-06 a HU-08); la gestión de pedidos sigue siendo alcance previsto. Consulta el [[Cronograma de liberación]] para ver el avance y sus pruebas.
+**Sprint 4:** pedidos contraentrega, gestión de pedidos, búsqueda y filtros. Consulta el [[Cronograma de liberación]] y el tablero para el seguimiento.
 
 ## Equipo
 
@@ -34,12 +34,12 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 | --- | --- | --- | --- |
 | 1 · cerrado | [[Sprint 1 — Planificación]] | [[Daily Scrum — Sprint 1]] | [[Sprint Review y Retrospectiva — Sprint 1]] |
 | 2 · cerrado | [[Sprint 2 — Planificación]] | [[Daily Scrum — Sprint 2]] | [[Sprint Review y Retrospectiva — Sprint 2]] |
-| 3 · en curso | [[Sprint 3 — Planificación]] | [[Daily Scrum — Sprint 3]] | [[Sprint Review y Retrospectiva — Sprint 3]] |
-| 4 · plantilla | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
+| 3 · cerrado técnicamente | [[Sprint 3 — Planificación]] | [[Daily Scrum — Sprint 3]] | [[Sprint Review y Retrospectiva — Sprint 3]] |
+| 4 · en curso | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
 
 ## Repositorio y tablero
 
 - [Repositorio y README principal](https://github.com/brayanrodallega/EcomPacific) — tecnologías, estructura de carpetas, configuración y ejecución local.
 - [Historias y tareas en GitHub Issues](https://github.com/brayanrodallega/EcomPacific/issues) — criterios de aceptación, tareas y evidencias.
 - [Tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2) — prioridades, iteraciones y estado del trabajo.
-- [Archivos de diseño de base de datos](https://github.com/brayanrodallega/EcomPacific/tree/sprint-3/database) — diagramas y SQL de diseño inicial; no son las migraciones del backend.
+- [Archivos de diseño de base de datos](https://github.com/brayanrodallega/EcomPacific/tree/develop/database) — diagramas y SQL de diseño inicial; no son las migraciones del backend.
