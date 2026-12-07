@@ -3,7 +3,7 @@
 **Planificación inicial:** 10 de octubre al 11 de noviembre de 2026.  
 **Cierre interno del proyecto previsto:** 13 de diciembre de 2026.  
 **Demo de avance (75 %):** miércoles 9 de diciembre.  
-**Entrega final:** 15 de diciembre de 2026, fecha informada por el equipo.  
+**Entrega final:** miércoles 16 de diciembre de 2026.  
 **Sustentación ante el docente:** fecha por confirmar. No equivale al cierre interno ni a la entrega.
 
 ## Plan por sprint
