@@ -1,6 +1,6 @@
 # Sprint 3 — Planificación
 
-**Período:** 4 al 6 de diciembre de 2026. **Estado:** en curso.
+**Período:** 4 al 6 de diciembre de 2026. **Estado:** cierre técnico registrado el 7 de diciembre. Los pendientes pasan al Sprint 4.
 
 ## Objetivo del sprint
 
@@ -25,3 +25,6 @@ Las HU-06 a HU-09 siguen abiertas. Los tres PR completan subtareas de backend, n
 Mostrar solo los flujos que se integren y prueben antes del corte. Priorizar visibilidad y existencias; el carrito no reserva stock. Ver [Tablero de EcoPacific](https://github.com/users/brayanrodallega/projects/5/views/2).
 
 **Páginas relacionadas:** [[Daily Scrum — Sprint 3]] · [[Sprint Review y Retrospectiva — Sprint 3]] · [[Cronograma de liberación]]
+
+
+**Cierre:** [PR #130](https://github.com/brayanrodallega/EcomPacific/pull/130) integrado a `sprint-3`; [PR #132](https://github.com/brayanrodallega/EcomPacific/pull/132) integrado a `develop`. El #131 queda abierto. Ver [[Sprint Review y Retrospectiva — Sprint 3]].
