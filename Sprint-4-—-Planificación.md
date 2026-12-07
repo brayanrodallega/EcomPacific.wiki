@@ -18,7 +18,7 @@ Completar pedidos contraentrega para recogida, desde el carrito hasta la consult
 ## Pendientes trasladados
 
 - Base de datos: #73, #81, #85, #89, #106, #108, #112 y #120.
-- Pruebas integradas: #107, #109, #113 y #117.
+- Pruebas integradas cerradas el 7 de diciembre en Railway (`develop`): [visibilidad #107](https://github.com/brayanrodallega/EcomPacific/issues/107#issuecomment-7495959779), [existencias #109](https://github.com/brayanrodallega/EcomPacific/issues/109#issuecomment-7495975643), [agregar al carrito #113](https://github.com/brayanrodallega/EcomPacific/issues/113#issuecomment-7495977297) y [revisar carrito #117](https://github.com/brayanrodallega/EcomPacific/issues/117#issuecomment-7495978758). La concurrencia al registrar pedidos sigue en HU-10.
 - Revisar las tarjetas antiguas #41, #45, #53 y #54 contra el código ya integrado antes de decidir si hay trabajo adicional. No abrir duplicados.
 
 Priorizar el flujo de pedidos; probar la última unidad, reintentos y cancelación con datos ficticios. Registrar el Daily, la Review y la retrospectiva cuando ocurran. Rama de trabajo: `sprint-4`, creada desde `develop` en `94116c4`.
