@@ -1,6 +1,6 @@
 # Requerimientos del producto — EcomPacific
 
-**Implementación al 4 de diciembre de 2026:** el incremento actual cubre catálogo, detalle, acceso administrativo, creación y edición (HU-01 a HU-05). Visibilidad, existencias y carrito (HU-06 a HU-08) están en planificación de Sprint 3; el resto de la tabla describe requisitos, no entregas. La trazabilidad por historia está en el [[Cronograma de liberación]].
+**Implementación al 7 de diciembre de 2026:** `develop` integra catálogo, detalle, acceso administrativo, creación, edición, visibilidad, existencias y carrito (HU-01 a HU-09). HU-10 a HU-13 se planifican en el Sprint 4 y no se presentan como entregadas. La trazabilidad por historia está en el [[Cronograma de liberación]].
 
 ## Requerimientos funcionales
 
@@ -12,7 +12,7 @@
 | RF-04 | Permitir al comprador agregar productos al carrito, modificar cantidades, retirar productos y revisar el total. | HU-08, HU-09 |
 | RF-05 | Permitir registrar un pedido como invitado, mostrar su referencia e indicar que se paga al recoger en tienda. | HU-10 |
 | RF-06 | Permitir al administrador consultar los pedidos y sus detalles, y actualizar su estado. | HU-11, HU-12 |
-| RF-07 | Permitir buscar por nombre y filtrar por categoría. Mejora opcional. | HU-13 |
+| RF-07 | Permitir buscar por nombre y filtrar por categoría en el catálogo público, por separado o en combinación. | HU-13 |
 
 ## Reglas de negocio
 
