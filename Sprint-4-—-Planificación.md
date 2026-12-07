@@ -1,17 +1,26 @@
 # Sprint 4 — Planificación
 
-**Ventana prevista:** 7 al 13 de diciembre de 2026. **Estado:** plantilla; el equipo aún no ha seleccionado historias.
+**Ventana del tablero:** 7 al 13 de diciembre de 2026. **Estado:** tareas preparadas; hora y acuerdos del Sprint Planning por registrar. Demostración del 75 % prevista para el miércoles 9, no entrega final.
 
-## Objetivo del sprint
+## Objetivo
 
-Por definir al revisar la capacidad y los pendientes reales del Sprint 3.
+Completar pedidos contraentrega para recogida, desde el carrito hasta la consulta y gestión en el panel, sin perder consistencia de inventario. Completar búsqueda y filtros y cerrar las verificaciones pendientes.
 
-## Selección y distribución
+| Historia | Resultado esperado | Tareas |
+| --- | --- | --- |
+| [HU-10 #28](https://github.com/brayanrodallega/EcomPacific/issues/28) | Pedido, inventario transaccional y reintento sin duplicados | [#133](https://github.com/brayanrodallega/EcomPacific/issues/133) a [#136](https://github.com/brayanrodallega/EcomPacific/issues/136) |
+| [HU-11 #29](https://github.com/brayanrodallega/EcomPacific/issues/29) | Consulta de pedidos solo para administradores | [#137](https://github.com/brayanrodallega/EcomPacific/issues/137) a [#140](https://github.com/brayanrodallega/EcomPacific/issues/140) |
+| [HU-12 #30](https://github.com/brayanrodallega/EcomPacific/issues/30) | Estados válidos, auditoría y restitución única | [#141](https://github.com/brayanrodallega/EcomPacific/issues/141) a [#144](https://github.com/brayanrodallega/EcomPacific/issues/144) |
+| [HU-13 #31](https://github.com/brayanrodallega/EcomPacific/issues/31) | Buscar y combinar filtros sin mostrar productos inactivos | [#145](https://github.com/brayanrodallega/EcomPacific/issues/145) a [#147](https://github.com/brayanrodallega/EcomPacific/issues/147) |
 
-| Historia confirmada | Resultado esperado | Responsables / subtareas | Dependencias y evidencia |
-| --- | --- | --- | --- |
-| Por acordar | | | |
+**Responsables:** Cristian (base de datos), Edwar (backend), Mario (frontend) y Brayan (coordinación y pruebas). Los criterios de aceptación están en las tareas. Dejar las validaciones en comentarios.
 
-**Demostración y criterio de cierre:** por acordar. Registrar solo tareas que el equipo seleccione en la planificación.
+## Pendientes trasladados
 
-**Páginas relacionadas:** [[Daily Scrum — Sprint 4]] · [[Sprint Review y Retrospectiva — Sprint 4]] · [[Cronograma de liberación]]
+- Base de datos: #73, #81, #85, #89, #106, #108, #112 y #120.
+- Pruebas integradas: #107, #109, #113 y #117.
+- Revisar las tarjetas antiguas #41, #45, #53 y #54 contra el código ya integrado antes de decidir si hay trabajo adicional. No abrir duplicados.
+
+Priorizar el flujo de pedidos; probar la última unidad, reintentos y cancelación con datos ficticios. Registrar el Daily, la Review y la retrospectiva cuando ocurran. Rama de trabajo: `sprint-4`, creada desde `develop` en `94116c4`.
+
+[[Daily Scrum — Sprint 4]] · [[Sprint Review y Retrospectiva — Sprint 4]] · [Tablero](https://github.com/users/brayanrodallega/projects/5/views/2)
