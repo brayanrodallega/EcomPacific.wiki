@@ -20,6 +20,6 @@ El Product Owner ordena las historias según el valor que aportan. Los Developer
 
 En el Sprint 1 se priorizó el catálogo; el detalle se completó en la integración posterior. Para no confundir el alcance con entregas, consulta **Seguimiento de tareas por sprint** en el [[Cronograma de liberación]].
 
-**Estado de referencia — Sprint 3:** HU-01 a HU-05 cuentan con código integrado; HU-06, HU-07 y HU-08 están planificadas en el Sprint 3. HU-09 a HU-12 no se presentan como implementadas; su selección se decide en planificación. HU-13 continúa como mejora opcional.
+**Estado de referencia al 7 de diciembre:** las HU-01 a HU-09 tienen código integrado en `develop`; el estado de aceptación de cada historia se consulta en el tablero. El Sprint 4 incluye pedidos (HU-10 a HU-12, P0) y búsqueda y filtros (HU-13, P2). Las 15 subtareas #133 a #147 quedaron en Ready al preparar el sprint. Consulta la [[Sprint 4 — Planificación]] para su alcance y el tablero para el estado en vivo.
 
 En la Sprint Planning se asigna la iteración únicamente a las historias seleccionadas. Completar una tarea de diseño o documentación no cambia por sí solo el estado de la historia a `Done`.
