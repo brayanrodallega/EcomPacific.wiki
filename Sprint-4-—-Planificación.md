@@ -1,6 +1,13 @@
 # Sprint 4 — Planificación
 
-**Ventana del tablero:** 7 al 13 de diciembre de 2026. **Estado:** 15 subtareas en Ready, vinculadas como sub-issues de HU-10 a HU-13. La hora y los acuerdos del Sprint Planning siguen por registrar. Demostración del 75 % prevista para el miércoles 9. El 13 es el cierre interno y la meta de los cuatro hitos; el 15 es la entrega indicada por el equipo. La sustentación no está confirmada.
+**Ventana del tablero:** 7 al 13 de diciembre de 2026. **Estado:** 15 subtareas en Ready, vinculadas como sub-issues de HU-10 a HU-13. Sprint Planning realizado el 7 de diciembre. Demostración del 75 % prevista para el miércoles 9. El 13 es el cierre interno y la meta de los cuatro hitos; la entrega final es el miércoles 16 de diciembre. La sustentación no está confirmada.
+
+## Acuerdos del Sprint Planning · 7 de diciembre de 2026
+
+- Se presentó el tablero al equipo, se repasaron las cuatro historias (HU-10 a HU-13) y se comunicaron las asignaciones individuales. Las tareas que están en **Ready** quedan dentro del Sprint 4. Los responsables, prioridades, tamaños y estimaciones se consultan en cada tarjeta.
+- El equipo trabajará desde `sprint-4`, creada desde `develop` después de integrar Sprint 3. `develop` se mantiene como base de la demo.
+- Para el avance del **75 % del miércoles 9 de diciembre**, se mostrará el incremento funcional del Sprint 3. Se añadirán avances del Sprint 4 solo si están listos y verificados.
+- Si alguien termina lo asignado y tiene disponibilidad, podrá apoyar a otro integrante para cumplir el cierre interno del 13. Las dudas se canalizan con Brayan.
 
 ## Objetivo
 
