@@ -1,6 +1,6 @@
 # Sprint Review y Retrospectiva — Sprint 4
 
-**Corte de trabajo:** 13 de diciembre de 2026 (Colombia). **Estado de las reuniones:** por registrar. Esta página prepara la conversación; no acredita asistencia, demostración al Product Owner ni acuerdos.
+**Corte documental:** 13 de diciembre de 2026, hora de Colombia. Esta página resume hechos verificables y propuestas preparadas para la reunión. No consigna reunión celebrada, asistencia, votos, aceptación ni acuerdos.
 
 ## Incremento integrado y evidencia
 
@@ -16,13 +16,36 @@
 
 El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. Registrar Daily y retrospectiva cuando el equipo entregue el reporte. Las 11 historias y 4 épicas quedaron cerradas; el tablero no tenía tarjetas en Ready, In progress ni In Review al verificar. La prueba en Railway fue pública y sin escrituras; el ciclo completo de pedidos se comprobó en el entorno local aislado. Ver [[Despliegue en Railway]].
 
-## Sprint Review — por registrar
+## Sprint Review — registro documental
 
-- Fecha, asistentes, incremento demostrado y entorno.
-- Aceptación o retroalimentación del Product Owner y cambios al backlog.
+El incremento preparado para mostrar comprende: buscar y filtrar, confirmar un pedido contraentrega para recogida, consultarlo desde la administración y cancelarlo comprobando que el stock se devuelve una sola vez. Los flujos de registro y cancelación completos se verificaron únicamente en un ambiente aislado. En Railway se comprobó despliegue y navegación pública, sin enviar pedidos ni escribir datos.
 
-## Retrospectiva — tablero preparado
+**Presentación, participantes y aceptación del Product Owner:** no registrados. La verificación técnica y el cierre de las issues no sustituyen esa aceptación. No se han documentado ajustes al backlog derivados de la reunión.
 
-Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764693335302599). Las tarjetas son insumos de conversación, no conclusiones. Registrar fecha, asistentes, puntos tratados, mejora acordada, responsable y fecha de seguimiento después de la sesión.
+## Retrospectiva — análisis documental
+
+Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764693335302599). Las tarjetas son puntos para conversar; no constituyen intervenciones, votos ni conclusiones del equipo.
+
+### Qué salió bien
+
+- Las historias de pedidos y catálogo quedaron integradas con trazabilidad por PR, issue y evidencia; se comprobó el recorrido de compra y administración con una base desechable.
+- Las carreras por la última unidad, los reintentos y la cancelación se probaron de forma explícita. El ajuste administrativo obsoleto ya no borra el descuento de un pedido.
+- Se separaron las migraciones de aplicación y los datos QA; el despliegue conservó los datos del ensayo de actualización y ambos servicios arrancaron en Railway.
+
+### Qué se puede mejorar
+
+- Integrar antes las ramas que cambian contratos compartidos, para detectar conflictos y divergencias entre API, frontend y datos antes del cierre.
+- Mantener un conjunto pequeño de pruebas ejecutables para concurrencia y fallos; no confiar solo en la demostración del camino feliz.
+- Adjuntar evidencia por historia al cerrar y registrar por separado qué se probó localmente y qué se verificó en el despliegue.
+
+### Acciones propuestas para discutir
+
+| Propuesta | Responsables sugeridos | Criterio de éxito |
+| --- | --- | --- |
+| Integrar temprano los cambios de API y frontend con una revisión del contrato y una corrida de navegador. | Jhon (backend) y Mario (frontend). | Antes del cierre del próximo cambio de pedidos, un PR de integración o de verificación enlaza el contrato y una prueba de navegador contra una API aislada. |
+| Mantener un checklist reproducible de migraciones y concurrencia con datos ficticios. | Cristian (base de datos) y Jhon (backend). | El PR de liberación enlaza un ensayo de migración y los resultados de última unidad, reintento, cancelación repetida y ajuste obsoleto. |
+| Exigir una evidencia por historia y registrar por separado el resultado de la revisión. | Brayan (coordinación), con el equipo. | Cada historia marcada Done enlaza su PR y al menos una evidencia que identifica entorno y resultado; cualquier aceptación del Product Owner se anota solo si queda confirmada. |
+
+**Acuerdos adoptados, responsables confirmados y fecha de seguimiento:** no registrados.
 
 **Páginas relacionadas:** [[Sprint 4 — Planificación]] · [[Daily Scrum — Sprint 4]] · [[Cronograma de liberación]] · [[Pruebas integradas del catálogo y la administración]]
