@@ -2,7 +2,7 @@
 
 API REST para la tienda online EcomPacific. Construida con NestJS, TypeScript, Sequelize y MySQL.
 
-**API vigente en `develop`:** catálogo y detalle públicos, autenticación y administración del catálogo (creación, edición, visibilidad y existencias). El carrito se guarda en el navegador y consulta la API de productos; no hay persistencia del carrito ni reserva de stock en el backend. El módulo de pedidos aún no está integrado. Para el arranque local en Node 22.12 o superior, carga explícitamente `backend/.env` con `node --env-file=.env ./node_modules/@nestjs/cli/bin/nest.js start --watch` desde `backend/`. Si usas Vite en el puerto 5173, ajusta `CORS_ORIGIN=http://localhost:5173` en ese archivo.
+**Incremento del Sprint 4:** catálogo y detalle públicos, autenticación, administración de productos e inventario y flujo de pedidos. Agregar al carrito no reserva existencias; confirmar un pedido sí registra y descuenta las unidades en una transacción.
 
 ## 📑 Tabla de Contenido
 
@@ -203,10 +203,11 @@ npx sequelize-cli db:migrate:status                # Ver estado
 | `inventario` | Existencias; `idProducto` → `producto.idProducto`. Guarda `cantidadDisponible`, `stockMinimo`, `idAlmacen` y `ubicacionAlmacen`. |
 | `usuarios` | Cuentas y roles. Incluye `intentos_login`, `ultimo_login_fallido`, `bloqueado_hasta`, `refresh_token` |
 
-### Tablas planificadas (aún no existen)
+### Tablas de pedidos del Sprint 4
 
-- `carritos`, `carrito_items`: diseño inicial; el incremento actual usa almacenamiento del navegador.
-- `ordenes`, `orden_items`
+- pedido y detalle_pedido: pedido y líneas con nombre y precio unitario históricos.
+- estado_pedido, transicion_estado_pedido e historial_estado_pedido: reglas del flujo y registro de los cambios.
+- carritos y carrito_items: nombres del diseño inicial; el carrito real permanece en el navegador.
 
 > `synchronize: true` está activo solo en desarrollo. En producción se usan migraciones.
 
@@ -216,22 +217,7 @@ npx sequelize-cli db:migrate:status                # Ver estado
 
 ## 👤 Administrador Inicial
 
-**No existe registro público de administradores.** El primer admin se crea manualmente.
-
-```bash
-# 1. Generar el hash de la contraseña
-node -e "console.log(require('bcrypt').hashSync('TuPasswordSegura', 10))"
-```
-
-```sql
--- 2. Insertar el usuario con rol ADMIN
-INSERT INTO usuarios (nombre, email, password, rol, activo, creado_en, actualizado_en)
-VALUES ('Administrador', 'admin@ejemplo.com', '<HASH_GENERADO>', 'ADMIN', 1, NOW(), NOW());
-```
-
-Luego se inicia sesión normalmente con `POST /api/auth/login`.
-
-> La contraseña del administrador **no debe** quedar en el repositorio.
+**No existe registro público de administradores.** El aprovisionamiento inicial se realiza por un operador autorizado. No uses las cuentas conocidas del seeder en un entorno publicado, ni pongas contraseñas en comandos, documentación, Git o registros. El procedimiento de entrega y su verificación se siguen en [#170](https://github.com/brayanrodallega/EcomPacific/issues/170).
 
 ---
 
@@ -541,8 +527,7 @@ Reglas asociadas:
 - Los productos no se eliminan físicamente: se desactivan con `activo = false`.
 - La edición actual guarda los campos de catálogo en `producto` y los de existencias en `inventario`; no modifica pedidos históricos.
 
-> Estado: el módulo de órdenes aún no existe, por lo que esta regla está definida
-> por diseño pero todavía no es verificable en ejecución.
+> Sprint 4: el historial conserva los valores capturados en detalle_pedido. Ver la prueba de edición posterior a un pedido en el [contrato de edición](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-05-consulta-y-edicion-productos.md).
 
 ### Campos actualizables de un producto
 
@@ -697,3 +682,13 @@ Invoke-RestMethod -Uri 'http://localhost:3000/api/productos/1' -Method Patch `
 UPDATE usuarios SET intentos_login = 0, bloqueado_hasta = NULL
 WHERE email = 'admin@ecompacific.com';
 ```
+
+## Pedidos del Sprint 4
+
+| Operación | Acceso | Resultado |
+| --- | --- | --- |
+| POST /api/pedidos | Invitado | Valida catálogo e inventario, calcula total, confirma pedido pendiente y no devuelve contacto. |
+| GET /api/pedidos, GET /api/pedidos/:id | ADMIN | Listado por fecha y detalle con líneas históricas. |
+| PATCH /api/pedidos/:id/estado | ADMIN | Transición válida, auditoría y restitución de stock una sola vez al cancelar. |
+
+Documentación técnica: [HU-10, registro de pedidos](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-10-registro-pedidos.md), [HU-11, listado](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-11-listado-pedidos.md) y [HU-12, estados](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-12-estados-pedidos.md). Resultados: [[Pruebas integradas del catálogo y la administración]].
