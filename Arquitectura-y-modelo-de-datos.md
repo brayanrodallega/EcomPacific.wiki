@@ -4,9 +4,9 @@
 
 | Componente | Tecnología | Responsabilidad |
 |---|---|---|
-| Frontend | React, TypeScript y Vite | Catálogo, detalle, acceso y panel para crear y editar productos. Consume la API. El carrito guarda la selección en el navegador y consulta precios y existencias vigentes en la API; no registra pedidos. |
-| Backend | NestJS, TypeScript y Sequelize | API de catálogo y autenticación, validación de solicitudes y operaciones administrativas de productos. Pedidos sigue como alcance previsto. |
-| Base de datos | MySQL | Persistir categorías, productos, inventario y usuarios del incremento actual. |
+| Frontend | React, TypeScript y Vite | Catálogo, detalle, acceso, administración de productos y pedidos. El carrito conserva la selección en el navegador y permite confirmarla como pedido de recogida mediante la API. |
+| Backend | NestJS, TypeScript y Sequelize | API de catálogo, autenticación, productos, inventario y pedidos. Confirma pedidos dentro de una transacción y aplica permisos y transiciones de estado. |
+| Base de datos | MySQL | Persiste categorías, productos, inventario, usuarios, pedidos, líneas, estados, transiciones e historial. |
 
 El navegador se comunica con el backend mediante la API. El backend consulta y actualiza MySQL; el frontend no se conecta directamente a la base de datos.
 
@@ -16,12 +16,12 @@ El navegador se comunica con el backend mediante la API. El backend consulta y a
 |---|---|
 | `frontend/frontend-app/` | Aplicación React y configuración de Vite. |
 | `backend/` | API y reglas de negocio. |
-| `database/` | Diagramas y SQL de diseño inicial. |
+| `database/` | Diagramas y SQL de diseño inicial. Los scripts de database/qa son datos de ensayo, no migraciones. |
 | `backend/src/migrations/` | Migraciones Sequelize para el esquema que usa la aplicación. |
 
 ## Esquema vigente de la aplicación
 
-Las [migraciones de Sequelize](https://github.com/brayanrodallega/EcomPacific/tree/develop/backend/src/migrations) de la rama `develop` son la referencia para levantar el backend local. Crean `categorias`, `producto`, `inventario` y `usuarios`. El campo `producto.activo` controla si el producto se muestra en el catálogo. Las tablas de carrito y pedidos del SQL inicial pertenecen al diseño, no a esas migraciones.
+Las [migraciones de Sequelize](https://github.com/brayanrodallega/EcomPacific/tree/sprint-4/backend/src/migrations) son la fuente del esquema de Sprint 4. A las tablas de catálogo, inventario y autenticación se suman pedido, detalle_pedido, historial_estado_pedido, estado_pedido y transicion_estado_pedido. El carrito sigue en el navegador y no reserva inventario; la confirmación del pedido registra líneas con copias de nombre y precio y descuenta inventario dentro de la misma transacción. Las tablas del SQL inicial se conservan como diseño histórico.
 
 ## Diseño de la base de datos
 
