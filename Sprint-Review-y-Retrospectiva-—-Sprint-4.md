@@ -10,6 +10,8 @@
 - **HU-13, catálogo ([#31](https://github.com/brayanrodallega/EcomPacific/issues/31)):** búsqueda combinada con categoría, estado sin resultados y restablecimiento ([#147](https://github.com/brayanrodallega/EcomPacific/issues/147)).
 - **Base de datos:** [#168](https://github.com/brayanrodallega/EcomPacific/pull/168) integra 11 scripts QA y enlaza 10 tareas. Las pruebas se hicieron con API NestJS, navegador y MySQL desechable en el commit 9b90ce6; no acreditan el despliegue del Sprint 4 en Railway.
 
+- **Cierre de HU-03 y HU-07:** [#171](https://github.com/brayanrodallega/EcomPacific/pull/171) aporta el procedimiento manual de alta inicial y el control de concurrencia del ajuste; 118 pruebas backend y 12 rondas de concurrencia documentadas en [#170](https://github.com/brayanrodallega/EcomPacific/issues/170), [#169](https://github.com/brayanrodallega/EcomPacific/issues/169) y [[Pruebas integradas del catálogo y la administración]].
+
 ## Sprint Review — por registrar
 
 - Fecha, asistentes, incremento demostrado y entorno.
