@@ -30,7 +30,7 @@ Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget
 
 - Las historias de pedidos y catálogo quedaron integradas con trazabilidad por PR, issue y evidencia; se comprobó el recorrido de compra y administración con una base desechable.
 - Las carreras por la última unidad, los reintentos y la cancelación se probaron de forma explícita. El ajuste administrativo obsoleto ya no borra el descuento de un pedido.
-- Se separaron las migraciones de aplicación y los datos QA; el despliegue conservó los datos del ensayo de actualización y ambos servicios arrancaron en Railway.
+- Se separaron las migraciones de aplicación y los datos QA; el ensayo aislado de actualización conservó los datos de prueba. Después, ambos servicios arrancaron en Railway.
 
 ### Qué se puede mejorar
 
