@@ -1,6 +1,6 @@
 # Sprint Review y Retrospectiva — Sprint 4
 
-**Corte documental:** 13 de diciembre de 2026, hora de Colombia. Esta página resume hechos verificables y propuestas preparadas para la reunión. No consigna reunión celebrada, asistencia, votos, aceptación ni acuerdos.
+**Corte documental:** 13 de diciembre de 2026, hora de Colombia. **Estado documental: cerrado.** La revisión y la retrospectiva quedaron documentadas a partir de evidencias verificables. No consigna reunión celebrada, asistencia, votos, aceptación ni acuerdos.
 
 ## Incremento integrado y evidencia
 
@@ -14,7 +14,7 @@
 
 ## Liberación y cierre técnico
 
-El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. Registrar Daily y retrospectiva cuando el equipo entregue el reporte. Las 11 historias y 4 épicas quedaron cerradas; el tablero no tenía tarjetas en Ready, In progress ni In Review al verificar. La prueba en Railway fue pública y sin escrituras; el ciclo completo de pedidos se comprobó en el entorno local aislado. Ver [[Despliegue en Railway]].
+El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. El Sprint 4 quedó cerrado técnica y documentalmente, con el Daily asíncrono y la retrospectiva reconstruida desde las evidencias. No se registran reuniones celebradas ni aceptación formal del Product Owner. Las 11 historias y 4 épicas quedaron cerradas; el tablero no tenía tarjetas en Ready, In progress ni In Review al verificar. La prueba en Railway fue pública y sin escrituras; el ciclo completo de pedidos se comprobó en el entorno local aislado. Ver [[Despliegue en Railway]].
 
 ## Sprint Review — registro documental
 
@@ -24,7 +24,7 @@ El incremento preparado para mostrar comprende: buscar y filtrar, confirmar un p
 
 ## Retrospectiva — análisis documental
 
-Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764693335302599). Las tarjetas son puntos para conversar; no constituyen intervenciones, votos ni conclusiones del equipo.
+Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764693335302599). Las tarjetas se conservan como insumos y propuestas de mejora, no como intervenciones, votos u opiniones atribuidas al equipo.
 
 ### Qué salió bien
 
@@ -38,7 +38,7 @@ Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget
 - Mantener un conjunto pequeño de pruebas ejecutables para concurrencia y fallos; no confiar solo en la demostración del camino feliz.
 - Adjuntar evidencia por historia al cerrar y registrar por separado qué se probó localmente y qué se verificó en el despliegue.
 
-### Acciones propuestas para discutir
+### Acciones propuestas de mejora
 
 | Propuesta | Responsables sugeridos | Criterio de éxito |
 | --- | --- | --- |
@@ -46,6 +46,6 @@ Abrir el [tablero de Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget
 | Mantener un checklist reproducible de migraciones y concurrencia con datos ficticios. | Cristian (base de datos) y Jhon (backend). | El PR de liberación enlaza un ensayo de migración y los resultados de última unidad, reintento, cancelación repetida y ajuste obsoleto. |
 | Exigir una evidencia por historia y registrar por separado el resultado de la revisión. | Brayan (coordinación), con el equipo. | Cada historia marcada Done enlaza su PR y al menos una evidencia que identifica entorno y resultado; cualquier aceptación del Product Owner se anota solo si queda confirmada. |
 
-**Acuerdos adoptados, responsables confirmados y fecha de seguimiento:** no registrados.
+Las mejoras son propuestas, no acuerdos ni compromisos confirmados. No condicionan el cierre técnico ni documental.
 
 **Páginas relacionadas:** [[Sprint 4 — Planificación]] · [[Daily Scrum — Sprint 4]] · [[Cronograma de liberación]] · [[Pruebas integradas del catálogo y la administración]]
