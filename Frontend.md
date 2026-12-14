@@ -1,6 +1,6 @@
 # EcomPacific — Frontend
 
-Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/EcomPacific/tree/develop/frontend/frontend-app). React 19, TypeScript, Vite y React Router. El navegador consume la API REST; no se conecta a MySQL.
+Código desplegado: [`frontend/frontend-app` en `main`](https://github.com/brayanrodallega/EcomPacific/tree/main/frontend/frontend-app). Los cambios se integran primero en `develop`. React 19, TypeScript, Vite y React Router. El navegador consume la API REST; no se conecta a MySQL. [Abrir la demo](https://ecopacific-frontend.up.railway.app/).
 
 ## Funciones integradas
 
