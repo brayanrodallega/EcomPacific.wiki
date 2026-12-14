@@ -217,7 +217,7 @@ npx sequelize-cli db:migrate:status                # Ver estado
 
 ## 👤 Administrador Inicial
 
-**No existe registro público de administradores.** El aprovisionamiento inicial se realiza por un operador autorizado. No uses las cuentas conocidas del seeder en un entorno publicado, ni pongas contraseñas en comandos, documentación, Git o registros. El procedimiento de entrega y su verificación se siguen en [#170](https://github.com/brayanrodallega/EcomPacific/issues/170).
+**No existe registro público de administradores.** El aprovisionamiento inicial se realiza por un operador autorizado. No uses las cuentas conocidas del seeder en un entorno publicado, ni pongas contraseñas en comandos, documentación, Git o registros. Usa el [procedimiento de aprovisionamiento inicial](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-03-autenticacion-administrativa.md#aprovisionamiento-inicial-en-el-entorno-de-entrega) integrado mediante [#171](https://github.com/brayanrodallega/EcomPacific/pull/171). Sigue la validación en [#170](https://github.com/brayanrodallega/EcomPacific/issues/170); no se crearon cuentas en Railway durante esta prueba.
 
 ---
 
@@ -692,3 +692,7 @@ WHERE email = 'admin@ecompacific.com';
 | PATCH /api/pedidos/:id/estado | ADMIN | Transición válida, auditoría y restitución de stock una sola vez al cancelar. |
 
 Documentación técnica: [HU-10, registro de pedidos](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-10-registro-pedidos.md), [HU-11, listado](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-11-listado-pedidos.md) y [HU-12, estados](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-12-estados-pedidos.md). Resultados: [[Pruebas integradas del catálogo y la administración]].
+
+## Existencias y compras concurrentes
+
+Ambas rutas administrativas comprueban la cantidad observada antes de aplicar un ajuste. Un pedido que ya haya cambiado el inventario hace que el ajuste obsoleto se rechace; el panel pide revisar la cantidad actual antes de reintentar. Pruebas y resultado: [#169](https://github.com/brayanrodallega/EcomPacific/issues/169) y [[Pruebas integradas del catálogo y la administración]].
