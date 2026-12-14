@@ -25,3 +25,10 @@ El entorno de demostración de EcoPacific se publicó el 4 de diciembre de 2026 
 ## Cambio del 7 de diciembre
 
 Frontend y backend quedaron conectados a `develop`; el PR #132 está activo en ambos servicios. Conservan sus dominios. MySQL, credenciales y variables no se modificaron. `sprint-4` es la rama de trabajo, no la fuente de la demo estable.
+
+## Verificación de liberación del Sprint 4
+
+1. Antes de promover la rama, verificar copia de respaldo o snapshot de MySQL y considerar las tres migraciones de pedidos del Sprint 4. No ejecutar los datos de database/qa en Railway.
+2. Después del merge a develop, confirmar que ambos servicios usan la revisión promovida y que las migraciones terminaron correctamente antes de validar el navegador.
+3. Comprobar catálogo, búsqueda y filtros, acceso administrativo y flujo de pedido con datos ficticios controlados. La prueba de cancelación debe registrar el cambio y restituir inventario una sola vez. Si no existe un entorno o una cuenta de prueba autorizada para una comprobación, registrarla como pendiente sin usar datos de clientes.
+4. Registrar el enlace al PR, revisión desplegada, fecha y resultados observados. El registro del 7 de diciembre y las evidencias locales de Sprint 4 no prueban que Sprint 4 ya esté activo en Railway.
