@@ -13,7 +13,7 @@ EcomPacific permitirá a una tienda publicar su oferta y gestionar sus pedidos d
 
 ## Alcance de la primera versión
 
-Esta sección describe el objetivo del producto. En `develop` ya están integrados catálogo, detalle, administración de productos y carrito (HU-01 a HU-09). Registrar y gestionar pedidos (HU-10 a HU-12), así como búsqueda y filtros (HU-13), forman parte del Sprint 4. Consulta el [[Cronograma de liberación]] para distinguir lo integrado de lo pendiente.
+Esta sección describe el objetivo del producto. El incremento del Sprint 4 implementa pedidos contraentrega para recogida, consulta y gestión administrativa de pedidos, y búsqueda con filtros, además del catálogo y carrito de sprints anteriores. Consulta el [[Cronograma de liberación]] para distinguir integración técnica, verificación de despliegue y revisión del producto.
 
 - **Catálogo público:** consultar productos activos, sus detalles, precios y disponibilidad.
 - **Administración del catálogo:** iniciar sesión, crear y editar productos, activar o desactivar su publicación y ajustar existencias.
