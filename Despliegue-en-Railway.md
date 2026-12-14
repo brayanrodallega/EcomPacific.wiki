@@ -2,10 +2,10 @@
 
 El entorno de demostración de EcoPacific se publicó el 4 de diciembre de 2026 en el plan Free de Railway. Usa una base nueva con productos ficticios de ejemplo, no datos de clientes.
 
-| Componente | URL o conexión | Código desplegado |
+| Componente | URL o conexión | Rama fuente configurada |
 | --- | --- | --- |
-| Frontend React + Vite | [Abrir EcoPacific](https://virtuous-nature-production-e95e0b2c.up.railway.app/) | `develop`, directorio `frontend/frontend-app/`. |
-| Backend NestJS | [Catálogo de la API](https://ecompacific-production.up.railway.app/api/productos) | `develop`, directorio `backend/`. |
+| Frontend React + Vite | [Abrir EcoPacific](https://virtuous-nature-production-e95e0b2c.up.railway.app/) | `main`, directorio `frontend/frontend-app/`. |
+| Backend NestJS | [Catálogo de la API](https://ecompacific-production.up.railway.app/api/productos) | `main`, directorio `backend/`. |
 | MySQL | Red privada de Railway, sin acceso público | Volumen persistente y esquema creado con migraciones de Sequelize. |
 
 ## Configuración aplicada
@@ -22,14 +22,14 @@ El entorno de demostración de EcoPacific se publicó el 4 de diciembre de 2026 
 
 [Volver a Home](https://github.com/brayanrodallega/EcomPacific/wiki)
 
-## Cambio del 7 de diciembre
+## Histórico · cambio del 7 de diciembre
 
-Frontend y backend quedaron conectados a `develop`; el PR #132 está activo en ambos servicios. Conservan sus dominios. MySQL, credenciales y variables no se modificaron. `sprint-4` es la rama de trabajo, no la fuente de la demo estable.
+Frontend y backend quedaron conectados a `develop`; el PR #132 quedó activo entonces en ambos servicios. Conservan sus dominios. MySQL, credenciales y variables no se modificaron. `sprint-4` es la rama de trabajo, no la fuente de la demo estable.
 
 ## Verificación de liberación del Sprint 4
 
 1. Antes de promover la rama, verificar copia de respaldo o snapshot de MySQL y considerar las tres migraciones de pedidos del Sprint 4. No ejecutar los datos de database/qa en Railway.
-2. Después del merge a develop, confirmar que ambos servicios usan la revisión promovida y que las migraciones terminaron correctamente antes de validar el navegador.
+2. Integrar en develop, promover por PR a main y confirmar que ambos servicios usan la revisión promovida. Si hay migraciones nuevas, confirmar que terminaron antes de validar el navegador.
 3. Comprobar catálogo, búsqueda y filtros, acceso administrativo y flujo de pedido con datos ficticios controlados. La prueba de cancelación debe registrar el cambio y restituir inventario una sola vez. Si no existe un entorno o una cuenta de prueba autorizada para una comprobación, registrarla como pendiente sin usar datos de clientes.
 4. Registrar el enlace al PR, revisión desplegada, fecha y resultados observados. El registro del 7 de diciembre y las evidencias locales de Sprint 4 no prueban que Sprint 4 ya esté activo en Railway.
 
@@ -39,3 +39,11 @@ Frontend y backend quedaron conectados a `develop`; el PR #132 está activo en a
 - Los registros de arranque de las 8:51 p. m. (Colombia) confirmaron la ejecución de las tres migraciones nuevas: creación de pedidos, estados de pedidos y restricción del vínculo entre el detalle y el producto. NestJS inició correctamente.
 - En el [sitio publicado](https://virtuous-nature-production-e95e0b2c.up.railway.app/) cargaron tres productos activos de la API. Buscar TECLADO y filtrar Tecnología dejó un resultado. Se abrió el detalle público, se agregó y quitó un artículo del carrito local y se abrió el formulario de confirmación sin enviarlo.
 - Entrar al área administrativa sin sesión redirigió al login. GET /api/pedidos sin token devolvió 401. No se creó ninguna cuenta, pedido ni cancelación en producción y no se modificaron datos de clientes. El recorrido positivo con registro, listado y cancelación se validó únicamente en el entorno local aislado con MySQL, NestJS y Chromium. Ver [[Pruebas integradas del catálogo y la administración]].
+
+## Rama de producción: main
+
+Flujo de liberación: integrar el trabajo en develop, promover a main mediante un PR y verificar el despliegue que Railway inicia desde main. En GitHub, main es la rama predeterminada.
+
+[#173](https://github.com/brayanrodallega/EcomPacific/pull/173) promovió develop a main en la revisión 391320f2bac29471f8bd0f3aa38c87f539b2c259. El árbol de código es idéntico al que se liberó en develop con [#172](https://github.com/brayanrodallega/EcomPacific/pull/172).
+
+La fuente de Railway se cambió de develop a main en frontend y backend. El redespliegue desde main está en curso; la verificación posterior se documenta por separado. No se modificaron MySQL, dominios, variables ni secretos.
