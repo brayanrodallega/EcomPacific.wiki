@@ -57,3 +57,17 @@ El 7 de diciembre se documentaron estas validaciones sobre el despliegue de `dev
 | Ajustar el carrito y revisar avisos de cambios de precio y stock | [#117](https://github.com/brayanrodallega/EcomPacific/issues/117#issuecomment-7495978758) |
 
 Estas pruebas no cubren registro de pedidos, descuento definitivo de inventario ni concurrencia; corresponden al alcance del Sprint 4.
+
+## Evidencia integrada del Sprint 4
+
+La validación de la revisión 9b90ce6 se ejecutó en navegador, contra la API NestJS y MySQL 8.4.7 desechable, con datos ficticios. No se usó Railway ni el modo mock.
+
+| Caso | Resultado observado | Evidencia |
+| --- | --- | --- |
+| Solicitud por la última unidad y reintento | Dos compras distintas obtuvieron 201/409 con un solo pedido; repetir el mismo código devuelve el mismo pedido y descuenta una sola vez. Sin pedido ni descuento parcial cuando falla una línea. | [#133](https://github.com/brayanrodallega/EcomPacific/issues/133), [#136](https://github.com/brayanrodallega/EcomPacific/issues/136) |
+| Lista y detalle administrativo | Listado vacío inicial, orden desc., detalle histórico y acceso solo ADMIN; sin token 401 y con cliente 403. | [#139](https://github.com/brayanrodallega/EcomPacific/issues/139), [#140](https://github.com/brayanrodallega/EcomPacific/issues/140) |
+| Transiciones y restitución única | Cancelación confirmada, historial tras recargar, restitución 0→1 y reintento 409. Flujo pendiente → confirmado → entregado e intentos inválidos comprobados. | [#141](https://github.com/brayanrodallega/EcomPacific/issues/141), [#143](https://github.com/brayanrodallega/EcomPacific/issues/143), [#144](https://github.com/brayanrodallega/EcomPacific/issues/144) |
+| Búsqueda y filtros | Búsqueda por mayúsculas, filtro combinado, ausencia de resultados, limpieza y exclusión de inactivos. | [#147](https://github.com/brayanrodallega/EcomPacific/issues/147) |
+| Carrito y avisos | Agregar no reserva ni descuenta stock; cambios de precio, stock y visibilidad avisados antes de confirmar. | [#112](https://github.com/brayanrodallega/EcomPacific/issues/112), [#120](https://github.com/brayanrodallega/EcomPacific/issues/120) |
+
+Los scripts de [#168](https://github.com/brayanrodallega/EcomPacific/pull/168) van en una base QA desechable; no son migraciones ni se ejecutan en Railway. Consultar [[Sprint Review y Retrospectiva — Sprint 4]] para estado de la revisión de producto.
