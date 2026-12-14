@@ -9,11 +9,14 @@ Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/Eco
 | Catálogo y detalle (HU-01 y HU-02) | `/`, `/productos/:id` | `GET /api/productos`, `GET /api/productos/:id` |
 | Acceso administrativo (HU-03) | `/login`, `/admin` | Inicio/cierre de sesión y consulta de la sesión |
 | Listado, creación y edición (HU-04 y HU-05) | `/admin/productos`, `/admin/productos/nuevo`, `/admin/productos/:id/editar` | Listado y categorías administrativos, `POST /api/productos`, detalle administrativo y `PATCH /api/productos/:id` |
-
 | Visibilidad y existencias (HU-06 y HU-07) | Formulario de edición de producto | `PATCH /api/productos/:id`; envía solo los campos modificados. |
 | Carrito (HU-08 y HU-09) | Catálogo, detalle y `/carrito` | Consulta precios, visibilidad y existencias vigentes en la API. |
+| Confirmación contraentrega (HU-10) | /carrito | POST /api/pedidos; confirma recogida en tienda. |
+| Lista y detalle de pedidos (HU-11) | /admin/pedidos y /admin/pedidos/:id | GET /api/pedidos y GET /api/pedidos/:id; requieren ADMIN. |
+| Gestionar pedido (HU-12) | /admin/pedidos/:id | PATCH /api/pedidos/:id/estado; requiere ADMIN. |
+| Búsqueda y categoría (HU-13) | / | GET /api/productos con criterios combinados. |
 
-El carrito guarda la selección en el navegador, permite ajustar cantidades y quitar productos, y avisa si cambia el precio o el stock. Agregar al carrito no reserva inventario ni registra un pedido. El flujo de pedidos y la búsqueda combinada con filtros son alcance del Sprint 4.
+El carrito guarda la selección, permite modificarla y avisa si cambia el precio o el stock. Agregar al carrito no crea un pedido ni reserva inventario; se registra un pedido únicamente al confirmar en la pantalla de carrito.
 
 ## Ejecutar localmente
 
