@@ -4,7 +4,7 @@ El entorno de demostración de EcoPacific se publicó el 4 de diciembre de 2026 
 
 | Componente | URL o conexión | Rama fuente configurada |
 | --- | --- | --- |
-| Frontend React + Vite | [Abrir EcoPacific](https://virtuous-nature-production-e95e0b2c.up.railway.app/) | `main`, directorio `frontend/frontend-app/`. |
+| Frontend React + Vite | [Abrir EcoPacific](https://ecopacific-frontend.up.railway.app/) | `main`, directorio `frontend/frontend-app/`. |
 | Backend NestJS | [Catálogo de la API](https://ecompacific-production.up.railway.app/api/productos) | `main`, directorio `backend/`. |
 | MySQL | Red privada de Railway, sin acceso público | Volumen persistente y esquema creado con migraciones de Sequelize. |
 
@@ -37,7 +37,7 @@ Frontend y backend quedaron conectados a `develop`; el PR #132 quedó activo ent
 
 - [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). El frontend y el backend quedaron activos y Railway marcó ambos despliegues como exitosos.
 - Los registros de arranque de las 8:51 p. m. (Colombia) confirmaron la ejecución de las tres migraciones nuevas: creación de pedidos, estados de pedidos y restricción del vínculo entre el detalle y el producto. NestJS inició correctamente.
-- En el [sitio publicado](https://virtuous-nature-production-e95e0b2c.up.railway.app/) cargaron tres productos activos de la API. Buscar TECLADO y filtrar Tecnología dejó un resultado. Se abrió el detalle público, se agregó y quitó un artículo del carrito local y se abrió el formulario de confirmación sin enviarlo.
+- En el dominio usado en ese despliegue histórico cargaron tres productos activos de la API. Buscar TECLADO y filtrar Tecnología dejó un resultado. Se abrió el detalle público, se agregó y quitó un artículo del carrito local y se abrió el formulario de confirmación sin enviarlo.
 - Entrar al área administrativa sin sesión redirigió al login. GET /api/pedidos sin token devolvió 401. No se creó ninguna cuenta, pedido ni cancelación en producción y no se modificaron datos de clientes. El recorrido positivo con registro, listado y cancelación se validó únicamente en el entorno local aislado con MySQL, NestJS y Chromium. Ver [[Pruebas integradas del catálogo y la administración]].
 
 ## Rama de producción: main
@@ -47,3 +47,7 @@ Flujo de liberación: integrar el trabajo en develop, promover a main mediante u
 [#173](https://github.com/brayanrodallega/EcomPacific/pull/173) promovió develop a main en la revisión 391320f2bac29471f8bd0f3aa38c87f539b2c259. El árbol de código es idéntico al que se liberó en develop con [#172](https://github.com/brayanrodallega/EcomPacific/pull/172).
 
 La fuente de Railway se cambió de develop a main en frontend y backend. Ambos servicios quedaron activos y Railway marcó exitoso el redespliegue de #173. Los registros del backend a las 9:06 p. m. del 13 de diciembre (Colombia) confirmaron que el esquema ya estaba actualizado, no se ejecutaron migraciones nuevas y NestJS inició correctamente. Desde el frontend recién desplegado se verificaron el catálogo real, la búsqueda TECLADO combinada con Tecnología y la redirección al login administrativo. Estas pruebas no escribieron datos en producción. No se modificaron MySQL, dominios, variables ni secretos.
+
+## Demo vigente
+
+La dirección actual del frontend es [EcoPacific en Railway](https://ecopacific-frontend.up.railway.app/). En la comprobación del catálogo se observaron 93 productos públicos repartidos en 8 categorías. Este resultado describe la demo, no una sustentación ni una aceptación formal. El registro del PR #172 conserva el catálogo observado en ese despliegue anterior.
