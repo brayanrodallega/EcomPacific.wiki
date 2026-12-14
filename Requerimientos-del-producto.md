@@ -1,6 +1,6 @@
 # Requerimientos del producto — EcomPacific
 
-**Implementación al 7 de diciembre de 2026:** `develop` integra catálogo, detalle, acceso administrativo, creación, edición, visibilidad, existencias y carrito (HU-01 a HU-09). HU-10 a HU-13 se planifican en el Sprint 4 y no se presentan como entregadas. La trazabilidad por historia está en el [[Cronograma de liberación]].
+**Estado técnico del Sprint 4:** pedidos contraentrega, listado y detalle administrativo, cambios de estado y búsqueda por categoría están integrados y validados en la rama de trabajo. Las pruebas locales no sustituyen el despliegue ni la verificación en Railway. Las reuniones se documentarán después de celebrarse. La trazabilidad por historia está en el [[Cronograma de liberación]].
 
 ## Requerimientos funcionales
 
