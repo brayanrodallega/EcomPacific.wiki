@@ -1,6 +1,6 @@
 # Requerimientos del producto — EcomPacific
 
-**Estado técnico del Sprint 4:** pedidos contraentrega, listado y detalle administrativo, cambios de estado y búsqueda por categoría están integrados y validados en la rama de trabajo. Las pruebas locales no sustituyen el despliegue ni la verificación en Railway. Las reuniones se documentarán después de celebrarse. La trazabilidad por historia está en el [[Cronograma de liberación]].
+**Estado del Sprint 4:** los pedidos contraentrega, la administración de pedidos y la búsqueda por categoría quedaron integrados; el incremento está publicado en Railway. Las evidencias distinguen la validación en entorno local de la comprobación pública de Railway. El Sprint 4 quedó cerrado técnica y documentalmente, con el Daily asíncrono y la retrospectiva reconstruida desde las evidencias. No se registran reuniones celebradas ni aceptación formal del Product Owner. La trazabilidad por historia está en el [[Cronograma de liberación]].
 
 ## Requerimientos funcionales
 
