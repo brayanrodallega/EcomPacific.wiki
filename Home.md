@@ -4,7 +4,7 @@ EcomPacific es una plataforma de comercio electrónico para una tienda.
 
 **Integrado en `develop`:** catálogo, acceso administrativo, creación y edición, visibilidad, existencias y carrito. Las historias con evidencias pendientes conservan su estado abierto.
 
-**Sprint 4:** pedidos contraentrega, gestión de pedidos, búsqueda y filtros. Consulta el [[Cronograma de liberación]] y el tablero para el seguimiento.
+**Estado técnico del Sprint 4:** pedidos contraentrega, listado y detalle administrativo, cambios de estado y búsqueda por categoría están integrados y validados en la rama de trabajo. Las pruebas locales no sustituyen el despliegue ni la verificación en Railway. Las reuniones se documentarán después de celebrarse. Consulta el [[Cronograma de liberación]] y el tablero para el seguimiento.
 
 ## Equipo
 
@@ -35,7 +35,7 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 | 1 · cerrado | [[Sprint 1 — Planificación]] | [[Daily Scrum — Sprint 1]] | [[Sprint Review y Retrospectiva — Sprint 1]] |
 | 2 · cerrado | [[Sprint 2 — Planificación]] | [[Daily Scrum — Sprint 2]] | [[Sprint Review y Retrospectiva — Sprint 2]] |
 | 3 · cerrado técnicamente | [[Sprint 3 — Planificación]] | [[Daily Scrum — Sprint 3]] | [[Sprint Review y Retrospectiva — Sprint 3]] |
-| 4 · en curso | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
+| 4 · incremento integrado; reuniones por registrar | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
 
 ## Repositorio y tablero
 
