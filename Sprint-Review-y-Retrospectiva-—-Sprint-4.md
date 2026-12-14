@@ -12,6 +12,10 @@
 
 - **Cierre de HU-03 y HU-07:** [#171](https://github.com/brayanrodallega/EcomPacific/pull/171) aporta el procedimiento manual de alta inicial y el control de concurrencia del ajuste; 118 pruebas backend y 12 rondas de concurrencia documentadas en [#170](https://github.com/brayanrodallega/EcomPacific/issues/170), [#169](https://github.com/brayanrodallega/EcomPacific/issues/169) y [[Pruebas integradas del catálogo y la administración]].
 
+## Liberación y cierre técnico
+
+El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. Registrar Daily y retrospectiva cuando el equipo entregue el reporte. Las 11 historias y 4 épicas quedaron cerradas; el tablero no tenía tarjetas en Ready, In progress ni In Review al verificar. La prueba en Railway fue pública y sin escrituras; el ciclo completo de pedidos se comprobó en el entorno local aislado. Ver [[Despliegue en Railway]].
+
 ## Sprint Review — por registrar
 
 - Fecha, asistentes, incremento demostrado y entorno.
