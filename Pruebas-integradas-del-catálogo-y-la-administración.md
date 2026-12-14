@@ -71,3 +71,10 @@ La validación de la revisión 9b90ce6 se ejecutó en navegador, contra la API N
 | Carrito y avisos | Agregar no reserva ni descuenta stock; cambios de precio, stock y visibilidad avisados antes de confirmar. | [#112](https://github.com/brayanrodallega/EcomPacific/issues/112), [#120](https://github.com/brayanrodallega/EcomPacific/issues/120) |
 
 Los scripts de [#168](https://github.com/brayanrodallega/EcomPacific/pull/168) van en una base QA desechable; no son migraciones ni se ejecutan en Railway. Consultar [[Sprint Review y Retrospectiva — Sprint 4]] para estado de la revisión de producto.
+
+## Cierre de acceso administrativo y ajuste de existencias
+
+La revisión e8eefa6, integrada en Sprint 4 mediante [#171](https://github.com/brayanrodallega/EcomPacific/pull/171), comprobó el aprovisionamiento inicial ([#170](https://github.com/brayanrodallega/EcomPacific/issues/170)) y la concurrencia del ajuste de stock ([#169](https://github.com/brayanrodallega/EcomPacific/issues/169)). Backend: compilación y 118 pruebas; frontend: compilación y lint.
+
+- **Administrador inicial:** el [procedimiento de aprovisionamiento inicial](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-03-autenticacion-administrativa.md#aprovisionamiento-inicial-en-el-entorno-de-entrega) produjo una sola cuenta ADMIN con bcrypt en MySQL desechable. Se rechazaron una base no coincidente y un alta repetida; el login devolvió 200 y la ruta administrativa 401 sin sesión y 200 con sesión. No se creó una cuenta en Railway.
+- **Ajuste y pedido concurrentes:** 12 rondas de pruebas con MySQL desechable, más comprobación del flujo en Chromium. Se verificó que ambas rutas de ajuste rechazan un valor desactualizado, que el pedido conserva su descuento y que el ajuste puede reintentarse tras revisar el valor vigente.
