@@ -78,3 +78,7 @@ La revisión e8eefa6, integrada en Sprint 4 mediante [#171](https://github.com/b
 
 - **Administrador inicial:** el [procedimiento de aprovisionamiento inicial](https://github.com/brayanrodallega/EcomPacific/blob/sprint-4/docs/backend/HU-03-autenticacion-administrativa.md#aprovisionamiento-inicial-en-el-entorno-de-entrega) produjo una sola cuenta ADMIN con bcrypt en MySQL desechable. Se rechazaron una base no coincidente y un alta repetida; el login devolvió 200 y la ruta administrativa 401 sin sesión y 200 con sesión. No se creó una cuenta en Railway.
 - **Ajuste y pedido concurrentes:** 12 rondas de pruebas con MySQL desechable, más comprobación del flujo en Chromium. Se verificó que ambas rutas de ajuste rechazan un valor desactualizado, que el pedido conserva su descuento y que el ajuste puede reintentarse tras revisar el valor vigente.
+
+## Comprobación posterior al despliegue de Sprint 4
+
+[#172](https://github.com/brayanrodallega/EcomPacific/pull/172) quedó activo en Railway con ambos servicios. Pasaron catálogo y detalle públicos, búsqueda y categoría, agregado y retiro del carrito local, acceso al formulario de confirmación sin enviarlo y protección del panel y del listado de pedidos sin sesión. No se registraron ni cancelaron pedidos en producción. El recorrido completo sigue acreditado por las pruebas aisladas descritas arriba. Ver [[Despliegue en Railway]].
