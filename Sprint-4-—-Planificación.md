@@ -30,14 +30,14 @@ Completar pedidos contraentrega para recogida, desde el carrito hasta la consult
 - Pruebas integradas cerradas el 7 de diciembre en Railway (`develop`): [visibilidad #107](https://github.com/brayanrodallega/EcomPacific/issues/107#issuecomment-7495959779), [existencias #109](https://github.com/brayanrodallega/EcomPacific/issues/109#issuecomment-7495975643), [agregar al carrito #113](https://github.com/brayanrodallega/EcomPacific/issues/113#issuecomment-7495977297) y [revisar carrito #117](https://github.com/brayanrodallega/EcomPacific/issues/117#issuecomment-7495978758). La concurrencia al registrar pedidos sigue en HU-10.
 - Revisar #41 y #45 por separado antes de decidir si requieren trabajo adicional. #53 y #54 ya quedaron cerradas como duplicados de #32 y #33.
 
-Priorizar el flujo de pedidos; probar la última unidad, reintentos y cancelación con datos ficticios. Registrar el Daily, la Review y la retrospectiva cuando ocurran. Rama de trabajo: `sprint-4`, creada desde `develop` en `94116c4`.
+Priorizar el flujo de pedidos; probar la última unidad, reintentos y cancelación con datos ficticios. Rama de trabajo: `sprint-4`, creada desde `develop` en `94116c4`.
 
 [[Daily Scrum — Sprint 4]] · [[Sprint Review y Retrospectiva — Sprint 4]] · [Tablero](https://github.com/users/brayanrodallega/projects/5/views/2)
 
 ## Seguimiento al cierre del período
 
-**Estado técnico del Sprint 4:** pedidos contraentrega, listado y detalle administrativo, cambios de estado y búsqueda por categoría están integrados y validados en la rama de trabajo. Las pruebas locales no sustituyen el despliegue ni la verificación en Railway. Las reuniones se documentarán después de celebrarse.
+**Cierre técnico y documental:** el incremento quedó integrado y publicado en Railway con el PR #172. Las pruebas locales y la comprobación pública de Railway se documentan por separado. El Sprint 4 quedó cerrado técnica y documentalmente, con el Daily asíncrono y la retrospectiva reconstruida desde las evidencias. No se registran reuniones celebradas ni aceptación formal del Product Owner.
 
 - PR backend: [#158](https://github.com/brayanrodallega/EcomPacific/pull/158), [#159](https://github.com/brayanrodallega/EcomPacific/pull/159), [#160](https://github.com/brayanrodallega/EcomPacific/pull/160), [#163](https://github.com/brayanrodallega/EcomPacific/pull/163). PR frontend: [#167](https://github.com/brayanrodallega/EcomPacific/pull/167), [#166](https://github.com/brayanrodallega/EcomPacific/pull/166), [#165](https://github.com/brayanrodallega/EcomPacific/pull/165), [#164](https://github.com/brayanrodallega/EcomPacific/pull/164). Datos QA: [#168](https://github.com/brayanrodallega/EcomPacific/pull/168).
 - La anotación anterior de tareas Ready o PR abiertos conserva el contexto del Planning. El seguimiento al cierre está en [[Pruebas integradas del catálogo y la administración]] y el tablero.
-- Los resultados de Daily, Review y retrospectiva se completarán cuando el equipo los confirme. El [tablero de retrospectiva en Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764693335302599) está preparado para la sesión.
+- Los registros documentales están completos en [[Daily Scrum — Sprint 4]] y [[Sprint Review y Retrospectiva — Sprint 4]]. El [tablero de retrospectiva en Miro](https://miro.com/app/board/uXjVEFk8ubw=/?moveToWidget=3458764693335302599) conserva los insumos de mejora.
