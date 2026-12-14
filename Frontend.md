@@ -9,7 +9,7 @@ Código actual: [`frontend/frontend-app`](https://github.com/brayanrodallega/Eco
 | Catálogo y detalle (HU-01 y HU-02) | `/`, `/productos/:id` | `GET /api/productos`, `GET /api/productos/:id` |
 | Acceso administrativo (HU-03) | `/login`, `/admin` | Inicio/cierre de sesión y consulta de la sesión |
 | Listado, creación y edición (HU-04 y HU-05) | `/admin/productos`, `/admin/productos/nuevo`, `/admin/productos/:id/editar` | Listado y categorías administrativos, `POST /api/productos`, detalle administrativo y `PATCH /api/productos/:id` |
-| Visibilidad y existencias (HU-06 y HU-07) | Formulario de edición de producto | `PATCH /api/productos/:id`; envía solo los campos modificados. |
+| Visibilidad y existencias (HU-06 y HU-07) | Formulario de edición de producto | `PATCH /api/productos/:id`; envía los campos modificados y, al cambiar existencias, la cantidad observada. Ante un cambio concurrente, el panel pide revisar y reintentar. |
 | Carrito (HU-08 y HU-09) | Catálogo, detalle y `/carrito` | Consulta precios, visibilidad y existencias vigentes en la API. |
 | Confirmación contraentrega (HU-10) | /carrito | POST /api/pedidos; confirma recogida en tienda. |
 | Lista y detalle de pedidos (HU-11) | /admin/pedidos y /admin/pedidos/:id | GET /api/pedidos y GET /api/pedidos/:id; requieren ADMIN. |
