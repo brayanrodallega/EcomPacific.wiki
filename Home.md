@@ -4,7 +4,7 @@ EcomPacific es una plataforma de comercio electrónico para una tienda.
 
 **Integrado en develop y publicado en Railway:** catálogo, administración, inventario, carrito, registro contraentrega, gestión de pedidos y búsqueda con filtros. Ver [[Despliegue en Railway]] para distinguir las comprobaciones públicas de las pruebas completas en el entorno local.
 
-**Estado técnico del Sprint 4:** 11 historias y 4 épicas cerradas. El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. Registrar Daily y retrospectiva cuando el equipo entregue el reporte. Consulta el [[Cronograma de liberación]] y el tablero.
+**Cierre técnico y documental del Sprint 4:** 11 historias y 4 épicas cerradas. El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. El Sprint 4 quedó cerrado técnica y documentalmente, con el Daily asíncrono y la retrospectiva reconstruida desde las evidencias. No se registran reuniones celebradas ni aceptación formal del Product Owner. Consulta el [[Cronograma de liberación]] y el tablero.
 
 ## Equipo
 
@@ -27,7 +27,7 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 ## Planificación y seguimiento
 
 - [[Product Backlog]] y [tablero de GitHub Projects](https://github.com/users/brayanrodallega/projects/5/views/2) — alcance, tareas y estado actual.
-- [[Cronograma de liberación]] — fechas, hitos y seguimiento con enlaces a issues y pruebas. Cierre interno previsto: 13 de diciembre. Entrega final: miércoles 16 de diciembre. Sustentación por confirmar.
+- [[Cronograma de liberación]] — fechas, hitos y seguimiento con enlaces a issues y pruebas. Corte del Sprint 4: 13 de diciembre; cierre técnico y documental registrado. Entrega final: miércoles 16 de diciembre. Sustentación por confirmar.
 - [[Definición de Terminado]] — criterios de aceptación, integración, revisión y evidencia.
 
 | Sprint | Planificación | Daily | Review y retrospectiva |
@@ -35,7 +35,7 @@ El Product Owner define las prioridades del producto y revisa los incrementos co
 | 1 · cerrado | [[Sprint 1 — Planificación]] | [[Daily Scrum — Sprint 1]] | [[Sprint Review y Retrospectiva — Sprint 1]] |
 | 2 · cerrado | [[Sprint 2 — Planificación]] | [[Daily Scrum — Sprint 2]] | [[Sprint Review y Retrospectiva — Sprint 2]] |
 | 3 · cerrado técnicamente | [[Sprint 3 — Planificación]] | [[Daily Scrum — Sprint 3]] | [[Sprint Review y Retrospectiva — Sprint 3]] |
-| 4 · cierre técnico publicado; reuniones por registrar | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
+| 4 · cerrado técnica y documentalmente | [[Sprint 4 — Planificación]] | [[Daily Scrum — Sprint 4]] | [[Sprint Review y Retrospectiva — Sprint 4]] |
 
 ## Repositorio y tablero
 
