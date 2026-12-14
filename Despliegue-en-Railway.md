@@ -32,3 +32,10 @@ Frontend y backend quedaron conectados a `develop`; el PR #132 está activo en a
 2. Después del merge a develop, confirmar que ambos servicios usan la revisión promovida y que las migraciones terminaron correctamente antes de validar el navegador.
 3. Comprobar catálogo, búsqueda y filtros, acceso administrativo y flujo de pedido con datos ficticios controlados. La prueba de cancelación debe registrar el cambio y restituir inventario una sola vez. Si no existe un entorno o una cuenta de prueba autorizada para una comprobación, registrarla como pendiente sin usar datos de clientes.
 4. Registrar el enlace al PR, revisión desplegada, fecha y resultados observados. El registro del 7 de diciembre y las evidencias locales de Sprint 4 no prueban que Sprint 4 ya esté activo en Railway.
+
+### Resultado observado · 13 de diciembre de 2026 (Colombia)
+
+- [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). El frontend y el backend quedaron activos y Railway marcó ambos despliegues como exitosos.
+- Los registros de arranque de las 8:51 p. m. (Colombia) confirmaron la ejecución de las tres migraciones nuevas: creación de pedidos, estados de pedidos y restricción del vínculo entre el detalle y el producto. NestJS inició correctamente.
+- En el [sitio publicado](https://virtuous-nature-production-e95e0b2c.up.railway.app/) cargaron tres productos activos de la API. Buscar TECLADO y filtrar Tecnología dejó un resultado. Se abrió el detalle público, se agregó y quitó un artículo del carrito local y se abrió el formulario de confirmación sin enviarlo.
+- Entrar al área administrativa sin sesión redirigió al login. GET /api/pedidos sin token devolvió 401. No se creó ninguna cuenta, pedido ni cancelación en producción y no se modificaron datos de clientes. El recorrido positivo con registro, listado y cancelación se validó únicamente en el entorno local aislado con MySQL, NestJS y Chromium. Ver [[Pruebas integradas del catálogo y la administración]].
