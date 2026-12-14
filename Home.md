@@ -2,9 +2,9 @@
 
 EcomPacific es una plataforma de comercio electrónico para una tienda.
 
-**Integrado en develop y publicado en Railway:** catálogo, administración, inventario, carrito, registro contraentrega, gestión de pedidos y búsqueda con filtros. Ver [[Despliegue en Railway]] para distinguir las comprobaciones públicas de las pruebas completas en el entorno local.
+**Incremento publicado en Railway:** catálogo, administración, inventario, carrito, registro contraentrega, gestión de pedidos y búsqueda con filtros. Ver [[Despliegue en Railway]] para distinguir las comprobaciones públicas de las pruebas completas en el entorno local.
 
-**Cierre técnico y documental del Sprint 4:** 11 historias y 4 épicas cerradas. El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. El Sprint 4 quedó cerrado técnica y documentalmente, con el Daily asíncrono y la retrospectiva reconstruida desde las evidencias. No se registran reuniones celebradas ni aceptación formal del Product Owner. Consulta el [[Cronograma de liberación]] y el tablero.
+**Cierre técnico y documental del Sprint 4:** 11 historias y 4 épicas cerradas. El 13 de diciembre de 2026 (Colombia), [#172](https://github.com/brayanrodallega/EcomPacific/pull/172) promovió Sprint 4 a develop (revisión 30943b619ded6851a11a3660e222cd2bb763d670). Railway confirmó ambos servicios activos y la comprobación pública pasó. El Sprint 4 quedó cerrado técnica y documentalmente, con el Daily asíncrono y la retrospectiva reconstruida desde las evidencias. No se registran reuniones celebradas ni aceptación formal del Product Owner. Consulta el [[Cronograma de liberación]] y el tablero. **Ramas vigentes:** main es la rama predeterminada de GitHub y la fuente de Railway. Los cambios se integran en develop y se promueven a main por PR. La promoción inicial quedó verificada en [#173](https://github.com/brayanrodallega/EcomPacific/pull/173). Ver [[Despliegue en Railway]].
 
 ## Equipo
 
